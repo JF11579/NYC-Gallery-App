@@ -139,6 +139,11 @@
     .bldg-list li { padding: 5px 0; border-top: 1px solid #eee; }
     .bldg-list li strong { display: inline; margin: 0; }
     .bldg-list .updated-badge { margin: 0 0 0 4px; }
+    /* Bigger location button for fingers */
+    @media (pointer: coarse) {
+      .mapboxgl-ctrl-group button.mapboxgl-ctrl-geolocate { width: 44px; height: 44px; }
+      .mapboxgl-ctrl-geolocate .mapboxgl-ctrl-icon { background-size: 30px; }
+    }
     .mapboxgl-popup-content { padding: 10px 14px; font-size: 13px; max-width: 220px; }
     .mapboxgl-popup-content strong { display: block; margin-bottom: 4px; }
     .mapboxgl-popup-content .addr { color: #555; margin-bottom: 4px; font-size: 12px; }
@@ -1401,7 +1406,15 @@ document.addEventListener('DOMContentLoaded', function () {
     zoom: savedView ? savedView.zoom : 12
   });
 
-  map.addControl(new mapboxgl.NavigationControl(), 'top-right');
+  // Phones and tablets: people pinch to zoom, so no +/- buttons. Rotation is
+  // turned off too, since without the compass button there'd be no way to
+  // straighten a twisted map.
+  const isTouch = window.matchMedia('(pointer: coarse)').matches;
+  if (isTouch) {
+    map.touchZoomRotate.disableRotation();
+  } else {
+    map.addControl(new mapboxgl.NavigationControl(), 'top-right');
+  }
 
   // 1) "You are here" blue dot, like Google Maps. The browser has to ask for
   // permission first, and asking the moment the page opens gets a lot of
