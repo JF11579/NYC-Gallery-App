@@ -144,6 +144,20 @@
       .mapboxgl-ctrl-group button.mapboxgl-ctrl-geolocate { width: 44px; height: 44px; }
       .mapboxgl-ctrl-geolocate .mapboxgl-ctrl-icon { background-size: 30px; }
     }
+    /* One-time hint pointing at the location button (phones) */
+    #locate-hint {
+      position: absolute; top: 64px; right: 8px; z-index: 2;
+      background: #1565c0; color: #fff; font-size: 13px; font-weight: 600;
+      padding: 7px 11px; border-radius: 6px; white-space: nowrap; cursor: pointer;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+      opacity: 0; transform: translateY(-4px);
+      transition: opacity 0.4s, transform 0.4s;
+    }
+    #locate-hint::before {   /* arrow up to the button */
+      content: ''; position: absolute; top: -6px; right: 16px;
+      border: 6px solid transparent; border-top: 0; border-bottom-color: #1565c0;
+    }
+    #locate-hint.show { opacity: 1; transform: none; }
     .mapboxgl-popup-content { padding: 10px 14px; font-size: 13px; max-width: 220px; }
     .mapboxgl-popup-content strong { display: block; margin-bottom: 4px; }
     .mapboxgl-popup-content .addr { color: #555; margin-bottom: 4px; font-size: 12px; }
@@ -299,6 +313,7 @@
       <option value="Staten Island">Staten Island</option>
     </select>
   </div>
+  <div id="locate-hint" hidden role="button">Tap to see where you are</div>
   <div id="legend">
     <h4>NYC Galleries</h4>
     <div><span class="legend-dot" style="background:#2e7d32"></span>New show</div>
@@ -1428,7 +1443,49 @@ document.addEventListener('DOMContentLoaded', function () {
   });
   map.addControl(geolocate, 'top-right');
   let autoLocating = false;
-  geolocate.on('trackuserlocationstart', () => { if (!autoLocating) track('locate_me'); });
+  geolocate.on('trackuserlocationstart', () => {
+    if (autoLocating) return;
+    track('locate_me');
+    try { localStorage.setItem('locateUsed', '1'); } catch (e) {}
+    hideLocateHint();
+  });
+
+  // A short-lived bubble under the (unlabeled) location button, on phones only.
+  // Skipped once someone has used the button, after 3 visits, and when
+  // permission is already granted (dot is automatic) or denied (tap won't work).
+  const locateHint = document.getElementById('locate-hint');
+  function hideLocateHint() {
+    locateHint.classList.remove('show');
+    setTimeout(() => { locateHint.hidden = true; }, 400);
+  }
+  function maybeShowLocateHint() {
+    if (!isTouch) return;
+    let shown = 0;
+    try {
+      if (localStorage.getItem('locateUsed')) return;
+      shown = Number(localStorage.getItem('locateHintShown') || 0);
+    } catch (e) {}
+    if (shown >= 3) return;
+    const show = () => {
+      try { localStorage.setItem('locateHintShown', String(shown + 1)); } catch (e) {}
+      locateHint.hidden = false;
+      requestAnimationFrame(() => locateHint.classList.add('show'));
+      setTimeout(hideLocateHint, 7000);
+      map.once('touchstart', hideLocateHint);
+    };
+    const later = () => setTimeout(show, 1200);
+    if (navigator.permissions && navigator.permissions.query) {
+      navigator.permissions.query({ name: 'geolocation' })
+        .then(s => { if (s.state === 'prompt') later(); })
+        .catch(later);
+    } else {
+      later();
+    }
+  }
+  locateHint.addEventListener('click', () => {
+    track('locate_hint_tap');
+    geolocate.trigger();
+  });
 
   function autoLocateIfAllowed() {
     if (!navigator.permissions || !navigator.permissions.query) return;
@@ -1663,6 +1720,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   map.on('load', () => {
     autoLocateIfAllowed();
+    maybeShowLocateHint();
     const dataUrl = 'data/galleries.json?v=' + Date.now();
 
     // One pin per building. Several galleries often share an address (a
