@@ -143,6 +143,12 @@
     .mapboxgl-popup-content strong { display: block; margin-bottom: 4px; }
     .mapboxgl-popup-content .addr { color: #555; margin-bottom: 4px; font-size: 12px; }
     .mapboxgl-popup-content a { color: #1565c0; text-decoration: none; }
+    /* Open/closed today, from each gallery's regular days on Google */
+    .today { font-size: 12px; margin-bottom: 4px; }
+    .today--open { color: #2e7d32; }
+    .today--closed { color: #888; }
+    .bldg-list li.is-closed { opacity: 0.55; }
+    .legend-dot.legend-closed { background: #9e9e9e; opacity: 0.35; }
     .updated-badge {
       display: inline-block; background: #2e7d32; color: white;
       font-size: 11px; padding: 1px 6px; border-radius: 3px; margin-bottom: 6px;
@@ -236,6 +242,8 @@
     }
     .gallery-card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
     .gallery-card--new { border-left: 3px solid #2e7d32; }
+    .gallery-card--closed { opacity: 0.6; }
+    .card-today { font-size: 12px; margin-top: 3px; }
     .card-name { font-size: 14px; font-weight: 600; color: #1a1a1a; margin-bottom: 4px; }
     .card-meta { font-size: 12px; color: #666; margin-bottom: 6px; }
     .card-boro {
@@ -290,6 +298,7 @@
     <h4>NYC Galleries</h4>
     <div><span class="legend-dot" style="background:#2e7d32"></span>New show</div>
     <div><span class="legend-dot" style="background:#9e9e9e"></span>No change</div>
+    <div id="legend-closed" hidden><span class="legend-dot legend-closed"></span><span id="legend-closed-label">Closed today</span></div>
     <div class="legend-multi-row"><span class="legend-dot legend-multi">3</span><span class="legend-dot legend-multi legend-multi--new">3</span><span>Several at one address<br><small>green = at least one new show</small></span></div>
   </div>
 </div>
@@ -351,7 +360,7 @@
 
     <div id="visitor-guide">
       <h3>How to use this map</h3>
-      <p>The map at the top of this page plots every gallery we track. A green marker means that gallery has posted a new show in the past week; a grey marker means no change since our last check. Use the borough buttons to narrow the map to Manhattan, Brooklyn, Queens, the Bronx, or Staten Island, or scroll down to browse the full directory as a list. Tapping any gallery — on the map or in the list — brings up its address and a link to its own website.</p>
+      <p>The map at the top of this page plots every gallery we track. A green marker means that gallery has posted a new show in the past week; a grey marker means no change since our last check. Galleries that are closed today are faded, so on a Sunday or Monday you can see at a glance which ones are open. Tap the location button to show where you are. Use the borough buttons to narrow the map to Manhattan, Brooklyn, Queens, the Bronx, or Staten Island, or scroll down to browse the full directory as a list. Tapping any gallery — on the map or in the list — brings up its address and a link to its own website.</p>
 
       <h3>Most NYC galleries are free to visit</h3>
       <p>One thing that surprises a lot of first-time visitors: commercial art galleries are almost always free, and you don't need a ticket, an appointment, or any intention to buy. You can walk in, look around for as long or as little as you like, and walk out again — that's completely normal, and it's how the galleries themselves expect most people to use them. Unlike museums, there's no admission and rarely a crowd, which makes an afternoon of gallery-hopping one of the best free things to do in New York.</p>
@@ -1358,6 +1367,12 @@ document.addEventListener('DOMContentLoaded', function () {
   cutoffDate.setDate(cutoffDate.getDate() - 8);
   const cutoff = cutoffDate.toISOString().slice(0, 10);
 
+  // Where the visitor was on the map. Coming back from a gallery's website
+  // (or reopening the installed app) used to reset to the whole city.
+  const VIEW_KEY = 'mapView';
+  let savedView = null;
+  try { savedView = JSON.parse(sessionStorage.getItem(VIEW_KEY)); } catch (e) {}
+
   const map = new mapboxgl.Map({
     container: 'map',
     style: {
@@ -1382,14 +1397,99 @@ document.addEventListener('DOMContentLoaded', function () {
         { id: 'labels-layer', type: 'raster', source: 'toner-labels' }
       ]
     },
-    center: [-73.975, 40.710],
-    zoom: 12
+    center: savedView ? savedView.center : [-73.975, 40.710],
+    zoom: savedView ? savedView.zoom : 12
   });
 
   map.addControl(new mapboxgl.NavigationControl(), 'top-right');
 
+  // 1) "You are here" blue dot, like Google Maps. The browser has to ask for
+  // permission first, and asking the moment the page opens gets a lot of
+  // "Block" taps (which can't be undone by the site), so the first time it's
+  // the button. Once allowed, the dot comes on by itself on every visit.
+  const geolocate = new mapboxgl.GeolocateControl({
+    positionOptions: { enableHighAccuracy: true },
+    trackUserLocation: true,
+    showUserHeading: true,
+    fitBoundsOptions: { maxZoom: 15 }
+  });
+  map.addControl(geolocate, 'top-right');
+  let autoLocating = false;
+  geolocate.on('trackuserlocationstart', () => { if (!autoLocating) track('locate_me'); });
+
+  function autoLocateIfAllowed() {
+    if (!navigator.permissions || !navigator.permissions.query) return;
+    navigator.permissions.query({ name: 'geolocation' }).then(status => {
+      if (status.state !== 'granted') return;
+      // Show the dot, but don't yank the map away from where the visitor was
+      // (back from a gallery website), or to their home if they're not in NYC.
+      const keepView = savedView ? { center: savedView.center, zoom: savedView.zoom } : null;
+      geolocate.once('geolocate', pos => {
+        const { latitude: lat, longitude: lng } = pos.coords;
+        const inNyc = lat > 40.49 && lat < 40.92 && lng > -74.27 && lng < -73.68;
+        if (keepView) map.jumpTo(keepView);
+        else if (!inNyc) map.jumpTo({ center: [-73.975, 40.710], zoom: 12 });
+      });
+      autoLocating = true;
+      geolocate.trigger();
+      autoLocating = false;
+    }).catch(() => {});
+  }
+
   let allFeatures = [];
-  let activeBoro = 'all';
+  let activeBoro = (savedView && savedView.boro) || 'all';
+
+  function saveView() {
+    try {
+      sessionStorage.setItem(VIEW_KEY, JSON.stringify({
+        center: map.getCenter().toArray(), zoom: map.getZoom(), boro: activeBoro
+      }));
+    } catch (e) {}
+  }
+  map.on('moveend', saveView);
+
+  // 2) Open or closed today, from each gallery's regular open days on Google
+  // (data/holiday_hours.json). A holiday entry for today wins over the usual
+  // week. We only have days, not times, so this is "today", not "right now".
+  const DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  const today = (() => {
+    const parts = new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit', weekday: 'short'
+    }).formatToParts(new Date());
+    const get = type => parts.find(x => x.type === type).value;
+    return {
+      iso: `${get('year')}-${get('month')}-${get('day')}`,
+      dow: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(get('weekday'))
+    };
+  })();
+  let hoursByKey = {};
+
+  // 'open' | 'closed' | 'unknown'
+  function todayStatus(props) {
+    const h = hoursByKey[props.name + '|' + props.address];
+    if (!h) return 'unknown';
+    if (h.status && h.status !== 'OPERATIONAL') return 'closed';
+    const special = h.special && h.special[today.iso];
+    if (special) return special.length ? 'open' : 'closed';
+    if (!h.open_days || !h.open_days.length) return 'unknown';
+    return h.open_days.includes(today.dow) ? 'open' : 'closed';
+  }
+  const isClosedToday = props => todayStatus(props) === 'closed';
+
+  function todayLabel(props) {
+    const s = todayStatus(props);
+    if (s === 'closed') return 'Closed today';
+    if (s !== 'open') return '';
+    const special = (hoursByKey[props.name + '|' + props.address].special || {})[today.iso];
+    return 'Open today' + (special ? ' · ' + special.join(', ') : '');
+  }
+
+  function todayHtml(props) {
+    const label = todayLabel(props);
+    if (!label) return '';
+    const cls = todayStatus(props) === 'closed' ? 'today--closed' : 'today--open';
+    return `<div class="today ${cls}">${esc(label)}</div>`;
+  }
   const MULTI_FILTER = ['>', ['get', 'count'], 1];
 
   // GA4 custom events — what visitors actually do, beyond "stayed 10 seconds".
@@ -1445,11 +1545,11 @@ document.addEventListener('DOMContentLoaded', function () {
     const badge = isNew ? '<span class="updated-badge">New show</span><br>' : '';
     const addr = props.address ? `<div class="addr">${esc(props.address)}</div>` : '';
     const site = props.url
-      ? `<a href="${esc(props.url)}">Visit website ↗</a>`
+      ? `<a href="${esc(props.url)}" target="_blank" rel="noopener">Visit website ↗</a>`
       : '';
     const popup = new mapboxgl.Popup({ offset: 10 })
       .setLngLat(coords)
-      .setHTML(badge + `<strong>${esc(props.name)}</strong>` + addr + site)
+      .setHTML(badge + `<strong>${esc(props.name)}</strong>` + addr + todayHtml(props) + site)
       .addTo(map);
     const siteLink = popup.getElement().querySelector('a[href]');
     if (siteLink) {
@@ -1467,12 +1567,16 @@ document.addEventListener('DOMContentLoaded', function () {
       const aNew = !!(a.properties.last_updated && a.properties.last_updated >= cutoff);
       const bNew = !!(b.properties.last_updated && b.properties.last_updated >= cutoff);
       if (aNew !== bNew) return bNew ? 1 : -1;
+      const aClosed = isClosedToday(a.properties), bClosed = isClosedToday(b.properties);
+      if (aClosed !== bClosed) return aClosed ? 1 : -1;
       return a.properties.name.localeCompare(b.properties.name);
     });
 
     const label = activeBoro === 'all' ? 'all five boroughs' : activeBoro;
+    const openCount = sorted.filter(f => todayStatus(f.properties) === 'open').length;
     document.getElementById('gallery-count-line').textContent =
-      sorted.length + ' galleries — ' + label;
+      sorted.length + ' galleries — ' + label
+      + (openCount ? ` · ${openCount} open today (${DAY_NAMES[today.dow]})` : '');
 
     const list = document.getElementById('gallery-list');
     list.innerHTML = '';
@@ -1482,7 +1586,9 @@ document.addEventListener('DOMContentLoaded', function () {
       const isNew = p.last_updated && p.last_updated >= cutoff;
 
       const card = document.createElement('div');
-      card.className = 'gallery-card' + (isNew ? ' gallery-card--new' : '');
+      const closed = isClosedToday(p);
+      card.className = 'gallery-card' + (isNew ? ' gallery-card--new' : '')
+        + (closed ? ' gallery-card--closed' : '');
 
       if (isNew) {
         const badge = document.createElement('span');
@@ -1507,6 +1613,14 @@ document.addEventListener('DOMContentLoaded', function () {
         metaEl.appendChild(document.createTextNode(' · ' + p.address));
       }
       card.appendChild(metaEl);
+
+      const todayText = todayLabel(p);
+      if (todayText) {
+        const todayEl = document.createElement('div');
+        todayEl.className = 'card-today ' + (closed ? 'today--closed' : 'today--open');
+        todayEl.textContent = todayText;
+        card.appendChild(todayEl);
+      }
 
       if (p.url) {
         const link = document.createElement('a');
@@ -1535,6 +1649,7 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   map.on('load', () => {
+    autoLocateIfAllowed();
     const dataUrl = 'data/galleries.json?v=' + Date.now();
 
     // One pin per building. Several galleries often share an address (a
@@ -1552,7 +1667,8 @@ document.addEventListener('DOMContentLoaded', function () {
         'circle-color': ['case', ['get', 'any_new'], '#2e7d32', '#9e9e9e'],
         'circle-stroke-width': 2.5,
         'circle-stroke-color': '#ffffff',
-        'circle-opacity': 1
+        'circle-opacity': ['case', ['get', 'all_closed'], 0.35, 1],
+        'circle-stroke-opacity': ['case', ['get', 'all_closed'], 0.35, 1]
       }
     });
     map.addLayer({
@@ -1565,7 +1681,7 @@ document.addEventListener('DOMContentLoaded', function () {
         'text-allow-overlap': true,
         'text-ignore-placement': true
       },
-      paint: { 'text-color': '#ffffff' }
+      paint: { 'text-color': '#ffffff', 'text-opacity': ['case', ['get', 'all_closed'], 0.6, 1] }
     });
 
     ['galleries-layer', 'galleries-count'].forEach(layer => {
@@ -1584,12 +1700,20 @@ document.addEventListener('DOMContentLoaded', function () {
       }
     });
 
-    fetch(dataUrl)
-      .then(r => r.json())
-      .then(data => {
+    // Hours are optional: if they fail to load, the map works as before.
+    const hoursReq = fetch('data/holiday_hours.json?v=' + Date.now())
+      .then(r => r.json()).then(d => d.galleries || {}).catch(() => ({}));
+    Promise.all([fetch(dataUrl).then(r => r.json()), hoursReq])
+      .then(([data, hours]) => {
+        hoursByKey = hours;
         allFeatures = data.features;
         map.getSource('galleries').setData(groupByBuilding(allFeatures));
-        buildGalleryList(allFeatures);
+        if (allFeatures.some(f => isClosedToday(f.properties))) {
+          document.getElementById('legend-closed-label').textContent =
+            'Closed today (' + DAY_NAMES[today.dow] + ')';
+          document.getElementById('legend-closed').hidden = false;
+        }
+        setActiveBorough(activeBoro);  // also restores a saved borough
       });
   });
 
@@ -1638,6 +1762,7 @@ document.addEventListener('DOMContentLoaded', function () {
           bid,
           count: members.length,
           any_new: members.some(m => isNewShow(m.properties)),
+          all_closed: members.every(m => isClosedToday(m.properties)),
           borough: members[0].properties.borough || ''
         }
       }))
@@ -1647,6 +1772,7 @@ document.addEventListener('DOMContentLoaded', function () {
   function showBuildingPopup(coords, members) {
     const sorted = [...members].sort((a, b) =>
       (isNewShow(b.properties) - isNewShow(a.properties))
+      || (isClosedToday(a.properties) - isClosedToday(b.properties))
       || a.properties.name.localeCompare(b.properties.name));
     // Shortest address = the plain street address, without floor or suite.
     const addr = members.map(m => m.properties.address || '')
@@ -1655,8 +1781,8 @@ document.addEventListener('DOMContentLoaded', function () {
     const rows = sorted.map((m, i) => {
       const p = m.properties;
       const badge = isNewShow(p) ? ' <span class="updated-badge">New show</span>' : '';
-      const site = p.url ? `<br><a href="${esc(p.url)}" data-i="${i}">Visit website ↗</a>` : '';
-      return `<li><strong>${esc(p.name)}</strong>${badge}${site}</li>`;
+      const site = p.url ? `<a href="${esc(p.url)}" data-i="${i}" target="_blank" rel="noopener">Visit website ↗</a>` : '';
+      return `<li${isClosedToday(p) ? ' class="is-closed"' : ''}><strong>${esc(p.name)}</strong>${badge}${todayHtml(p) || '<br>'}${site}</li>`;
     }).join('');
     const popup = new mapboxgl.Popup({ offset: 14, maxWidth: '260px' })
       .setLngLat(coords)
@@ -1682,6 +1808,7 @@ document.addEventListener('DOMContentLoaded', function () {
       map.setFilter('galleries-count', boroFilter ? ['all', MULTI_FILTER, boroFilter] : MULTI_FILTER);
     }
     if (allFeatures.length) buildGalleryList(allFeatures);
+    saveView();
   }
 
   document.querySelectorAll('.boro-btn').forEach(btn => {
