@@ -76,6 +76,76 @@ First run: Thanksgiving 112 closed / 0 open; Black Friday 79 closed / 3 open.
 Normal week: open Fri 97%, Thu 96%, Sat 80%, Mon 35%, Sun 29%.
 Indexing requested 11/24. Linked from homepage, footer, visitor guide, sitemap.
 Promotion: r/nycart post drafted 11/24 (lead with the Thanksgiving numbers, link the page, ask what galleries are missing); post ~11/25.
+**Not posted as of 11/30.** Redrafted 11/30 for December (Thanksgiving as a finding, then
+what to expect). Joe wants it up before Thu 12/3. Check r/nycart's self-promotion
+rules first. Draft:
+
+> **Title:** I tracked holiday hours for 956 NYC galleries. On Thanksgiving, not one
+> said it would be open. Here's what to expect for the rest of December.
+>
+> I run a free map of NYC's walk-in galleries (nycgallerytracker.com). Last week I
+> pulled the holiday hours every gallery posts on Google, to see what's actually open
+> between Thanksgiving and New Year's.
+>
+> Thanksgiving was clear-cut:
+> - **112 galleries said they were closed. 0 said they were open.** (The other ~840
+>   hadn't posted anything.)
+> - Black Friday: 79 closed, 3 open (303 Gallery, Rafael Gallery, Westwood).
+>
+> Some things that might help for December:
+> - **The next three weeks are the best time to go.** Shows are up, openings have
+>   slowed down, and the rooms are quiet. Many shows close around mid-month, though.
+> - **Christmas to New Year's is when the most galleries are closed.** Some shut for
+>   the whole week. Google only shows holiday hours about a week ahead, so I'll update
+>   the page around Dec 18 for Christmas and Dec 26 for New Year's.
+> - **Normal week:** Thursday (96%) and Friday (97%) are your best days. On Sunday
+>   (29%) and Monday (35%), most galleries are closed.
+> - **If you're dragging visitors to the Rockefeller tree:** 53 galleries are within
+>   a ten-minute walk, mostly up around 57th St. Bryant Park has 13 nearby (most are
+>   upstairs in office buildings, so check the lobby directory).
+>
+> The full page lists every gallery by holiday:
+> https://nycgallerytracker.com/nyc-art-galleries-holidays.html
+>
+> Two questions for this sub:
+> 1. Which galleries am I missing? Readers here have already caught the Upper East
+>    Side being undercounted and Gowanus being left out entirely, and both are fixed.
+> 2. If you work at a gallery and know your holiday schedule, post it here. Lots of
+>    galleries never update Google, and I'd rather list the real hours.
+
+## Map improvements from Joe's own phone test (2026-11-30)
+
+All in `index.html` (plus the menu builder in `render_area_pages.py`), all live.
+
+- **Location dot:** Mapbox GeolocateControl. First time = tap the button (asking on
+  page load gets "Block" taps the site can't undo). Once permission is granted, the dot
+  turns on automatically each visit; it won't move the map off a saved view, or to a
+  spot outside NYC. Phones show a "Tap to see where you are" bubble under the button
+  (max 3 page loads, stops once used, skipped if permission granted/denied).
+- **Open/closed today:** from `open_days` + holiday `special` dates in
+  `data/holiday_hours.json` (days only, no times, so "today" not "right now").
+  Pins: colour = new show (green) / no change (grey); **hollow ring = closed today**
+  (faded dots were tried first; faded green and grey looked the same). 2x2 legend.
+  List: closed cards dimmed and sorted after open ones; count line shows "N open today".
+  Galleries added after 11/24 have no hours yet, so they're never shown as closed until the next
+  `fetch_holiday_hours.py` run (~Dec 18). Saving opening *times* in that run would allow
+  "open now".
+- **Gallery website links** in map popups now open a new tab (in the installed app there
+  was no way back). Map view + chosen area saved in sessionStorage and restored.
+- **Phones:** no +/- or compass buttons (pinch to zoom; rotation disabled so the map
+  can't get stuck twisted); bigger location button; legend folds into a "Map key" pill
+  (remembers if left open); menu label hidden so it can't hit the location button.
+- **Neighborhood menu replaced the borough buttons** (84% of galleries are in
+  Manhattan, so the borough filter did little and didn't move the map). Picking an area
+  filters pins + list and fits the map to it. `render_area_pages.py`
+  (`inject_area_menu`) writes the menu and the centroid table into index.html
+  (STATIC:AREAMENU), so the map uses the same nearest-centroid rule as the area pages.
+  ~70 galleries are in no listed neighborhood; they show under their borough.
+- **New GA4 events:** `locate_me`, `locate_hint_tap`, `area_filter` (replaces
+  `borough_filter`), `legend_toggle`.
+- Not yet checked on a real phone: the hint bubble, the 44px button, the Map key pill
+  (tested in phone-sized frames only). Joe confirmed the location button shows on his
+  phone (Chrome).
 
 ## Google Search Console / indexing
 
@@ -231,6 +301,12 @@ a bounce. Visitors landing directly on an inner page were never counted at all.
 ---
 
 ## Open follow-ups
+
+- [ ] **By Thu 2026-12-03:** post the r/nycart holiday draft (in "Holiday hours page" above).
+- [ ] **~2026-12-07:** in GA4, check whether people use the new map features
+      (`locate_me`, `locate_hint_tap`, `area_filter`, `legend_toggle`).
+- [ ] **~Dec 18 holiday-hours run:** consider also saving opening times, so the map can
+      show "open now" instead of "open today".
 
 - [x] 2026-11-24: push notifications had been broken since the 10/12 domain move
       (OneSignal Site URL was still the netlify.app address). Fixed in OneSignal →
