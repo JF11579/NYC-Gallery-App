@@ -116,6 +116,22 @@
       font-size: 13px; line-height: 1.8; z-index: 1;
     }
     #legend h4 { margin: 0 0 6px; font-size: 13px; font-weight: 600; }
+    /* Phones: the legend folds into a small "Map key" button */
+    #legend-toggle { display: none; }
+    @media (pointer: coarse) {
+      #legend { bottom: 28px; left: 8px; }
+      #legend-toggle {
+        display: block; margin: 6px 0 0; padding: 0; border: 0; background: none;
+        font: 600 13px sans-serif; color: #1565c0; cursor: pointer;
+      }
+      #legend.collapsed { padding: 0; background: none; box-shadow: none; }
+      #legend.collapsed #legend-body { display: none; }
+      #legend.collapsed #legend-toggle {
+        margin: 0; padding: 7px 12px; border-radius: 16px;
+        background: rgba(255,255,255,0.95); box-shadow: 0 1px 4px rgba(0,0,0,0.25);
+      }
+      #legend-toggle .legend-dot { width: 10px; height: 10px; margin-right: 3px; }
+    }
     .legend-dot {
       display: inline-block; width: 12px; height: 12px; border-radius: 50%;
       margin-right: 6px; vertical-align: middle;
@@ -278,6 +294,10 @@
     @media (max-width: 600px) {
       #header-tagline { display: none; }
       #map-wrapper { height: 50vh; }
+      /* Leave room for the location button on narrow phones */
+      #filter-label { display: none; }
+      #filter { top: 10px; left: 8px; padding: 5px 6px; }
+      #area-select { max-width: calc(100vw - 90px); }
       #gallery-list { grid-template-columns: 1fr; gap: 8px; padding: 12px; }
     }
   </style>
@@ -300,6 +320,7 @@
   </div>
   <div id="locate-hint" hidden role="button">Tap to see where you are</div>
   <div id="legend">
+    <div id="legend-body">
     <h4>NYC Galleries</h4>
     <table class="lg-grid">
       <tr><th></th><th class="lg-closed">Open</th><th class="lg-closed" id="legend-closed-label">Closed today</th></tr>
@@ -307,6 +328,8 @@
       <tr><td class="lg-label">No change</td><td><span class="legend-dot" style="background:#9e9e9e"></span></td><td class="lg-closed"><span class="legend-dot legend-ring" style="--ring:#9e9e9e"></span></td></tr>
     </table>
     <div class="legend-multi-row"><span class="legend-dot legend-multi">3</span><span class="legend-dot legend-multi legend-multi--new">3</span><span>Several at one address<br><small>green = at least one new show</small></span></div>
+    </div>
+    <button id="legend-toggle" type="button" aria-expanded="true">Hide key</button>
   </div>
 </div>
 
@@ -1492,6 +1515,29 @@ document.addEventListener('DOMContentLoaded', function () {
       autoLocating = false;
     }).catch(() => {});
   }
+
+  // Phones: start with the legend folded into a "Map key" button, unless the
+  // visitor left it open last time.
+  const legendEl = document.getElementById('legend');
+  const legendToggle = document.getElementById('legend-toggle');
+  function setLegendOpen(open) {
+    legendEl.classList.toggle('collapsed', !open);
+    legendToggle.setAttribute('aria-expanded', String(open));
+    legendToggle.innerHTML = open ? 'Hide key'
+      : '<span class="legend-dot" style="background:#2e7d32"></span>'
+        + '<span class="legend-dot legend-ring" style="--ring:#9e9e9e"></span> Map key';
+  }
+  if (isTouch) {
+    let open = false;
+    try { open = localStorage.getItem('legendOpen') === '1'; } catch (e) {}
+    setLegendOpen(open);
+  }
+  legendToggle.addEventListener('click', () => {
+    const open = legendEl.classList.contains('collapsed');
+    setLegendOpen(open);
+    track('legend_toggle', { open });
+    try { localStorage.setItem('legendOpen', open ? '1' : '0'); } catch (e) {}
+  });
 
   let allFeatures = [];
   // 'all', a borough name, or a neighborhood name (older saves used .boro).
