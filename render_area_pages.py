@@ -48,6 +48,7 @@ RADIUS_KM = 1.4        # a gallery must be within this of a centroid to get its 
 NEW_DAYS = 8           # "new show" window, matching render_gallery_html.py
 
 AREAS_RE = re.compile(r"(<!-- STATIC:AREAS -->)(.*?)(<!-- /STATIC:AREAS -->)", re.S)
+AREAMENU_RE = re.compile(r"(<!-- STATIC:AREAMENU -->)(.*?)(<!-- /STATIC:AREAMENU -->)", re.S)
 
 # Neighborhood centroids as [lon, lat] (galleries.json uses lon,lat order).
 # Only the dense art districts — everything else falls back to the borough page.
@@ -768,6 +769,40 @@ def inject_index_nav(all_areas):
     print("  Injected neighborhood nav into index.html")
 
 
+def inject_area_menu(all_areas):
+    """Fill the <!-- STATIC:AREAMENU --> block in index.html: the map's
+    "jump to a neighborhood" menu. The centroids and radius ride along as data
+    attributes so the map assigns galleries to neighborhoods exactly as these
+    pages do. Neighborhoods are listed busiest first; same set as the pages."""
+    if not INDEX_PATH.exists():
+        return
+    html = INDEX_PATH.read_text()
+    if not AREAMENU_RE.search(html):
+        print("  NOTE: no <!-- STATIC:AREAMENU --> markers in index.html; skipping menu")
+        return
+    centroids = json.dumps(NEIGHBORHOODS, separators=(",", ":"))
+    opts = ['<option value="all">All of NYC</option>']
+    for b in ["Manhattan", "Brooklyn"]:
+        hoods = sorted((a for a in all_areas
+                        if a not in BOROUGHS and all_areas[a]["borough"] == b),
+                       key=lambda a: (-len(all_areas[a]["galleries"]), a))
+        opts.append(f'<optgroup label="{esc(b)}">'
+                    f'<option value="{esc(b)}">All of {esc(b)}</option>'
+                    + "".join(f'<option value="{esc(h)}">{esc(h)}</option>' for h in hoods)
+                    + "</optgroup>")
+    others = [b for b in BOROUGHS[2:] if b in all_areas]
+    if others:
+        opts.append('<optgroup label="Other boroughs">'
+                    + "".join(f'<option value="{esc(b)}">{esc(b)}</option>' for b in others)
+                    + "</optgroup>")
+    block = (f'<select id="area-select" aria-label="Jump to a neighborhood" '
+             f'data-radius-km="{RADIUS_KM}" data-centroids="{esc(centroids)}">'
+             + "".join(opts) + "</select>")
+    html = AREAMENU_RE.sub(lambda m: m.group(1) + block + m.group(3), html)
+    INDEX_PATH.write_text(html)
+    print("  Injected neighborhood menu into index.html")
+
+
 def main():
     geojson = json.loads(DATA_PATH.read_text())
     features = geojson["features"]
@@ -819,6 +854,7 @@ def main():
     print(f"  Wrote sitemap.xml with {sitemap.count('<loc>')} URLs")
 
     inject_index_nav(all_areas)
+    inject_area_menu(all_areas)
     print(f"Done. Generated {len(slugs)} area pages.")
 
 

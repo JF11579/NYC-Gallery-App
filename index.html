@@ -102,17 +102,12 @@
       display: flex; gap: 5px; align-items: center; flex-wrap: wrap;
     }
     #filter-label { font-weight: 600; margin-right: 2px; white-space: nowrap; }
-    .boro-btn {
-      border: 1px solid #bbb; background: #fff; border-radius: 4px;
-      padding: 3px 8px; font-size: 12px; cursor: pointer; white-space: nowrap;
-      font-family: sans-serif;
+    #area-select {
+      font-size: 13px; padding: 4px 6px; max-width: 58vw;
+      border: 1px solid #bbb; border-radius: 4px; font-family: sans-serif; background: #fff;
     }
-    .boro-btn.active { background: #1565c0; color: #fff; border-color: #1565c0; }
-    .boro-btn:hover:not(.active) { background: #f0f0f0; }
-    #boro-select {
-      display: none; font-size: 12px; padding: 4px 6px;
-      border: 1px solid #bbb; border-radius: 4px; font-family: sans-serif;
-    }
+    /* 16px stops iPhones zooming the page when the menu is tapped */
+    @media (pointer: coarse) { #area-select { font-size: 16px; } }
 
     #legend {
       position: absolute; bottom: 20px; left: 12px;
@@ -284,8 +279,6 @@
       #header-tagline { display: none; }
       #map-wrapper { height: 50vh; }
       #gallery-list { grid-template-columns: 1fr; gap: 8px; padding: 12px; }
-      #boro-buttons { display: none; }
-      #boro-select { display: inline-block; }
     }
   </style>
 </head>
@@ -302,23 +295,8 @@
 <div id="map-wrapper">
   <div id="map"></div>
   <div id="filter">
-    <span id="filter-label">Borough:</span>
-    <div id="boro-buttons">
-      <button class="boro-btn active" data-boro="all">All</button>
-      <button class="boro-btn" data-boro="Manhattan">Manhattan</button>
-      <button class="boro-btn" data-boro="Brooklyn">Brooklyn</button>
-      <button class="boro-btn" data-boro="Queens">Queens</button>
-      <button class="boro-btn" data-boro="Bronx">Bronx</button>
-      <button class="boro-btn" data-boro="Staten Island">Staten Island</button>
-    </div>
-    <select id="boro-select" aria-label="Filter by borough">
-      <option value="all">All</option>
-      <option value="Manhattan">Manhattan</option>
-      <option value="Brooklyn">Brooklyn</option>
-      <option value="Queens">Queens</option>
-      <option value="Bronx">Bronx</option>
-      <option value="Staten Island">Staten Island</option>
-    </select>
+    <label id="filter-label" for="area-select">Neighborhood:</label>
+    <!-- STATIC:AREAMENU --><select id="area-select" aria-label="Jump to a neighborhood" data-radius-km="1.4" data-centroids="{&quot;Chelsea&quot;:[-74.0014,40.7465],&quot;SoHo&quot;:[-74.0016,40.7233],&quot;Tribeca&quot;:[-74.0089,40.7163],&quot;Lower East Side&quot;:[-73.9857,40.715],&quot;East Village&quot;:[-73.9843,40.7265],&quot;Greenwich Village&quot;:[-74.0021,40.7336],&quot;Upper East Side&quot;:[-73.9626,40.7736],&quot;Midtown&quot;:[-73.984,40.7549],&quot;Harlem&quot;:[-73.9465,40.8116],&quot;Bushwick&quot;:[-73.9213,40.6942],&quot;Williamsburg&quot;:[-73.9571,40.7141],&quot;Greenpoint&quot;:[-73.951,40.7304],&quot;DUMBO&quot;:[-73.9887,40.7033],&quot;Bedford-Stuyvesant&quot;:[-73.9412,40.6872],&quot;Gowanus&quot;:[-73.989,40.6748],&quot;Park Slope&quot;:[-73.9776,40.671],&quot;Red Hook&quot;:[-74.0112,40.6772],&quot;Sunset Park&quot;:[-74.01,40.6553],&quot;Crown Heights&quot;:[-73.9442,40.6694]}"><option value="all">All of NYC</option><optgroup label="Manhattan"><option value="Manhattan">All of Manhattan</option><option value="Chelsea">Chelsea</option><option value="SoHo">SoHo</option><option value="Upper East Side">Upper East Side</option><option value="Lower East Side">Lower East Side</option><option value="Tribeca">Tribeca</option><option value="Midtown">Midtown</option><option value="East Village">East Village</option><option value="Greenwich Village">Greenwich Village</option><option value="Harlem">Harlem</option></optgroup><optgroup label="Brooklyn"><option value="Brooklyn">All of Brooklyn</option><option value="DUMBO">DUMBO</option><option value="Williamsburg">Williamsburg</option><option value="Greenpoint">Greenpoint</option><option value="Bushwick">Bushwick</option><option value="Gowanus">Gowanus</option><option value="Red Hook">Red Hook</option><option value="Sunset Park">Sunset Park</option><option value="Bedford-Stuyvesant">Bedford-Stuyvesant</option></optgroup><optgroup label="Other boroughs"><option value="Queens">Queens</option><option value="Bronx">Bronx</option><option value="Staten Island">Staten Island</option></optgroup></select><!-- /STATIC:AREAMENU -->
   </div>
   <div id="locate-hint" hidden role="button">Tap to see where you are</div>
   <div id="legend">
@@ -389,7 +367,7 @@
 
     <div id="visitor-guide">
       <h3>How to use this map</h3>
-      <p>The map at the top of this page plots every gallery we track. A green marker means that gallery has posted a new show in the past week; a grey marker means no change since our last check. Galleries that are closed today are drawn as hollow rings (still green if they have a new show), so on a Sunday or Monday you can see at a glance which ones are open. Tap the location button to show where you are. Use the borough buttons to narrow the map to Manhattan, Brooklyn, Queens, the Bronx, or Staten Island, or scroll down to browse the full directory as a list. Tapping any gallery — on the map or in the list — brings up its address and a link to its own website.</p>
+      <p>The map at the top of this page plots every gallery we track. A green marker means that gallery has posted a new show in the past week; a grey marker means no change since our last check. Galleries that are closed today are drawn as hollow rings (still green if they have a new show), so on a Sunday or Monday you can see at a glance which ones are open. Tap the location button to show where you are. Use the neighborhood menu to jump to an area like Chelsea, the Lower East Side or Bushwick, which moves the map there and narrows the list, or scroll down to browse the full directory as a list. Tapping any gallery — on the map or in the list — brings up its address and a link to its own website.</p>
 
       <h3>Most NYC galleries are free to visit</h3>
       <p>One thing that surprises a lot of first-time visitors: commercial art galleries are almost always free, and you don't need a ticket, an appointment, or any intention to buy. You can walk in, look around for as long or as little as you like, and walk out again — that's completely normal, and it's how the galleries themselves expect most people to use them. Unlike museums, there's no admission and rarely a crowd, which makes an afternoon of gallery-hopping one of the best free things to do in New York.</p>
@@ -398,7 +376,7 @@
       <p>Galleries typically open new exhibitions with a reception on a Thursday evening, when several in a neighborhood stay open late and the streets get lively — a good time to go if you like a bit of atmosphere. For a quieter visit, weekday and weekend afternoons are ideal. Hours vary, and many galleries close on Sundays and Mondays, so it's worth checking a gallery's own website (linked from its listing here) before making a special trip.</p>
 
       <h3>Finding the ones you'd never notice</h3>
-      <p>Plenty of New York's galleries hide on upper floors, behind plain doors, or on blocks you would never think to look — which is exactly why this map exists. Filter to your borough, see what's nearby, and you'll likely find a space or two you have walked past without ever realizing it was there. That is the whole idea: a little less art hiding in plain sight.</p>
+      <p>Plenty of New York's galleries hide on upper floors, behind plain doors, or on blocks you would never think to look — which is exactly why this map exists. Jump to your neighborhood, see what's nearby, and you'll likely find a space or two you have walked past without ever realizing it was there. That is the whole idea: a little less art hiding in plain sight.</p>
     </div>
   </div>
 
@@ -1516,12 +1494,13 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   let allFeatures = [];
-  let activeBoro = (savedView && savedView.boro) || 'all';
+  // 'all', a borough name, or a neighborhood name (older saves used .boro).
+  let activeArea = (savedView && (savedView.area || savedView.boro)) || 'all';
 
   function saveView() {
     try {
       sessionStorage.setItem(VIEW_KEY, JSON.stringify({
-        center: map.getCenter().toArray(), zoom: map.getZoom(), boro: activeBoro
+        center: map.getCenter().toArray(), zoom: map.getZoom(), area: activeArea
       }));
     } catch (e) {}
   }
@@ -1637,10 +1616,37 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   }
 
+  // Neighborhoods: same nearest-centroid rule (and table) as the area pages,
+  // which render_area_pages.py writes into the menu's data attributes.
+  const areaSelect = document.getElementById('area-select');
+  const BOROUGH_NAMES = ['Manhattan', 'Brooklyn', 'Queens', 'Bronx', 'Staten Island'];
+  let HOOD_CENTROIDS = {};
+  try { HOOD_CENTROIDS = JSON.parse(areaSelect.dataset.centroids || '{}'); } catch (e) {}
+  const HOOD_RADIUS_KM = Number(areaSelect.dataset.radiusKm) || 1.4;
+
+  function distanceKm([lon1, lat1], [lon2, lat2]) {
+    const rad = Math.PI / 180;
+    const dLat = (lat2 - lat1) * rad, dLon = (lon2 - lon1) * rad;
+    const h = Math.sin(dLat / 2) ** 2
+      + Math.cos(lat1 * rad) * Math.cos(lat2 * rad) * Math.sin(dLon / 2) ** 2;
+    return 2 * 6371 * Math.asin(Math.sqrt(h));
+  }
+  function hoodOf(coords) {
+    let best = '', bestD = HOOD_RADIUS_KM;
+    for (const [hood, c] of Object.entries(HOOD_CENTROIDS)) {
+      const d = distanceKm(coords, c);
+      if (d < bestD) { best = hood; bestD = d; }
+    }
+    return best;
+  }
+  function inArea(f, area) {
+    if (area === 'all') return true;
+    if (BOROUGH_NAMES.includes(area)) return f.properties.borough === area;
+    return f.properties.hood === area;
+  }
+
   function buildGalleryList(features) {
-    const filtered = activeBoro === 'all'
-      ? features
-      : features.filter(f => f.properties.borough === activeBoro);
+    const filtered = features.filter(f => inArea(f, activeArea));
 
     const sorted = [...filtered].sort((a, b) => {
       const aNew = !!(a.properties.last_updated && a.properties.last_updated >= cutoff);
@@ -1651,7 +1657,7 @@ document.addEventListener('DOMContentLoaded', function () {
       return a.properties.name.localeCompare(b.properties.name);
     });
 
-    const label = activeBoro === 'all' ? 'all five boroughs' : activeBoro;
+    const label = activeArea === 'all' ? 'all five boroughs' : activeArea;
     const openCount = sorted.filter(f => todayStatus(f.properties) === 'open').length;
     document.getElementById('gallery-count-line').textContent =
       sorted.length + ' galleries — ' + label
@@ -1795,13 +1801,14 @@ document.addEventListener('DOMContentLoaded', function () {
       .then(([data, hours]) => {
         hoursByKey = hours;
         allFeatures = data.features;
+        allFeatures.forEach(f => { f.properties.hood = hoodOf(f.geometry.coordinates); });
         map.getSource('galleries').setData(groupByBuilding(allFeatures));
         if (allFeatures.some(f => isClosedToday(f.properties))) {
           document.getElementById('legend-closed-label').innerHTML =
             'Closed today<br>(' + DAY_NAMES[today.dow] + ')';
           document.getElementById('legend').classList.add('has-closed');
         }
-        setActiveBorough(activeBoro);  // also restores a saved borough
+        setActiveArea(activeArea, { move: false });  // restores a saved choice
       });
   });
 
@@ -1851,7 +1858,9 @@ document.addEventListener('DOMContentLoaded', function () {
           count: members.length,
           any_new: members.some(m => isNewShow(m.properties)),
           all_closed: members.every(m => isClosedToday(m.properties)),
-          borough: members[0].properties.borough || ''
+          borough: members[0].properties.borough || '',
+          // "|Manhattan|Chelsea|" so one map filter handles boroughs and neighborhoods
+          areas: '|' + (members[0].properties.borough || '') + '|' + (members[0].properties.hood || '') + '|'
         }
       }))
     };
@@ -1884,31 +1893,34 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
-  const boroSelect = document.getElementById('boro-select');
-
-  function setActiveBorough(boro) {
-    activeBoro = boro;
-    document.querySelectorAll('.boro-btn').forEach(b => b.classList.toggle('active', b.dataset.boro === boro));
-    boroSelect.value = boro;
+  // Pick an area: narrow the pins and the list, and (unless restoring a saved
+  // view) move the map to fit what's left.
+  function setActiveArea(area, { move = true } = {}) {
+    if (![...areaSelect.options].some(o => o.value === area)) area = 'all';
+    activeArea = area;
+    areaSelect.value = area;
     if (map.getLayer('galleries-layer')) {
-      const boroFilter = activeBoro === 'all' ? null : ['==', ['get', 'borough'], activeBoro];
-      map.setFilter('galleries-layer', boroFilter);
-      map.setFilter('galleries-count', boroFilter ? ['all', MULTI_FILTER, boroFilter] : MULTI_FILTER);
+      const areaFilter = area === 'all' ? null : ['in', '|' + area + '|', ['get', 'areas']];
+      map.setFilter('galleries-layer', areaFilter);
+      map.setFilter('galleries-count', areaFilter ? ['all', MULTI_FILTER, areaFilter] : MULTI_FILTER);
     }
     if (allFeatures.length) buildGalleryList(allFeatures);
+    if (move) {
+      const matches = allFeatures.filter(f => inArea(f, area));
+      if (area === 'all' || !matches.length) {
+        map.flyTo({ center: [-73.975, 40.710], zoom: 12, duration: 800 });
+      } else {
+        const bounds = new mapboxgl.LngLatBounds();
+        matches.forEach(f => bounds.extend(f.geometry.coordinates));
+        map.fitBounds(bounds, { padding: { top: 60, bottom: 30, left: 30, right: 30 }, maxZoom: 15.5, duration: 800 });
+      }
+    }
     saveView();
   }
 
-  document.querySelectorAll('.boro-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      track('borough_filter', { borough: btn.dataset.boro });
-      setActiveBorough(btn.dataset.boro);
-    });
-  });
-
-  boroSelect.addEventListener('change', () => {
-    track('borough_filter', { borough: boroSelect.value });
-    setActiveBorough(boroSelect.value);
+  areaSelect.addEventListener('change', () => {
+    track('area_filter', { area: areaSelect.value });
+    setActiveArea(areaSelect.value);
   });
 
   const digestForm = document.querySelector('#digest-signup form');
