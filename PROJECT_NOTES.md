@@ -76,47 +76,30 @@ First run: Thanksgiving 112 closed / 0 open; Black Friday 79 closed / 3 open.
 Normal week: open Fri 97%, Thu 96%, Sat 80%, Mon 35%, Sun 29%.
 Indexing requested 11/24. Linked from homepage, footer, visitor guide, sitemap.
 Promotion: r/nycart post drafted 11/24 (lead with the Thanksgiving numbers, link the page, ask what galleries are missing); post ~11/25.
-**Not posted as of 11/30.** Redrafted 11/30 for December, map paragraph added 12/2 (Thanksgiving as a finding, then
-what to expect). Joe wants it up before Thu 12/3. Check r/nycart's self-promotion
-rules first. Draft:
+**Not posted yet.** 12/2: the long 11/30 draft (~10 topics, ~400 words) was replaced
+by a short one with two things: the open-today map (useful to locals, and it shows
+off the site's improvements) and the "what's missing?" ask. Thanksgiving, Christmas-week
+closures (unverified: no data yet), the tree/Bryant Park items and the holiday page
+link were dropped. Post **Fri 12/4 or Sat 12/5 morning** so it's useful for that Sunday.
+Check r/nycart's self-promotion rules first.
 
-> **Title:** I tracked holiday hours for 956 NYC galleries. On Thanksgiving, not one
-> said it would be open. Here's what to expect for the rest of December.
+> **Title:** Most NYC galleries are closed Sundays and Mondays, so I made my map show
+> which ones are open today
 >
-> I run a free map of NYC's walk-in galleries (nycgallerytracker.com). A week ago I
-> pulled the holiday hours every gallery posts on Google, to see what's actually open
-> between Thanksgiving and New Year's.
+> I run a free map of NYC's walk-in galleries (nycgallerytracker.com), about 950
+> across the five boroughs.
 >
-> Thanksgiving was clear-cut:
-> - **112 galleries said they were closed. 0 said they were open.** (The other ~840
->   hadn't posted anything.)
-> - Black Friday: 79 closed, 3 open (303 Gallery, Rafael Gallery, Westwood).
+> Something I kept running into: on a Sunday only about 3 in 10 are open, and on a
+> Monday about 1 in 3. So the map now shows galleries that are open today as solid
+> dots and closed ones as hollow rings, based on the hours each gallery lists on
+> Google. Green means a new show went up in the past week.
 >
-> Some things that might help for December:
-> - **The next three weeks are the best time to go.** Shows are up, openings have
->   slowed down, and the rooms are quiet. Many shows close around mid-month, though.
-> - **Christmas to New Year's is when the most galleries are closed.** Some shut for
->   the whole week. Google only shows holiday hours about a week ahead, so I'll update
->   the page around Dec 18 for Christmas and Dec 26 for New Year's.
-> - **Normal week:** Thursday (96%) and Friday (97%) are your best days. On Sunday
->   (29%) and Monday (35%), most galleries are closed.
-> - **If you're dragging visitors to the Rockefeller tree:** 53 galleries are within
->   a ten-minute walk, mostly up around 57th St. Bryant Park has 13 nearby (most are
->   upstairs in office buildings, so check the lobby directory).
->
-> The full page lists every gallery by holiday:
-> https://nycgallerytracker.com/nyc-art-galleries-holidays.html
->
-> The map itself now shows which galleries are open today (closed ones are hollow
-> rings), so on a Sunday or Monday you can see at a glance where to go. You can also
-> jump straight to a neighborhood like Chelsea or Bushwick, and tap the location button
-> to see what's near you.
->
-> Two questions for this sub:
-> 1. Which galleries am I missing? Readers here have already caught the Upper East
->    Side being undercounted and Gowanus being left out entirely, and both are fixed.
-> 2. If you work at a gallery and know your holiday schedule, post it here. Lots of
->    galleries never update Google, and I'd rather list the real hours.
+> If you know a gallery that's missing, or one whose hours are wrong, tell me and
+> I'll fix it.
+
+The holiday page's "What to expect" section also claims many galleries close between
+Christmas and New Year's; that's general knowledge, not our data. Revisit after the
+Dec 18 run.
 
 ## Map improvements from Joe's own phone test (2026-11-30)
 
@@ -307,7 +290,7 @@ a bounce. Visitors landing directly on an inner page were never counted at all.
 
 ## Open follow-ups
 
-- [ ] **By Thu 2026-12-03:** post the r/nycart holiday draft (in "Holiday hours page" above).
+- [ ] **Fri 12/4 or Sat 12/5 morning:** post the short r/nycart draft (in "Holiday hours page" above).
 - [ ] **~2026-12-07:** in GA4, check whether people use the new map features
       (`locate_me`, `locate_hint_tap`, `area_filter`, `legend_toggle`).
 - [ ] **~Dec 18 holiday-hours run:** consider also saving opening times, so the map can
