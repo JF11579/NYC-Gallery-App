@@ -322,7 +322,11 @@ a bounce. Visitors landing directly on an inner page were never counted at all.
       Search, last 28 days: 104 clicks, 2.84K impressions, avg position ~11.
       Top pages: holidays page 38 clicks (Thanksgiving spike 11/26-27), galleries/chelsea 24,
       home 19, routes/chelsea 5, routes/soho 5.
-- [ ] Re-check Search Console ~2026-12-16: did the 20 waiting pages get crawled?
+      2026-12-02: requested indexing (URL Inspection) for galleries/soho, tribeca, bushwick,
+      williamsburg, dumbo. All 5 accepted. Sitemap last read 12/1, 49 pages, Success.
+- [ ] Re-check Search Console ~2026-12-16: did the 20 waiting pages get crawled? If the 5
+      requested ones went in, request the next batch (east-village, upper-east-side, manhattan,
+      bronx, staten-island, /new-shows/).
 - [ ] Review the homepage as a first-time visitor (phone) — why do people leave in seconds?
 - [x] 2026-10-23: homepage Queens note claimed "nearly as many galleries as Brooklyn";
       data showed 5 vs 55 (data correct, no mis-tagged boroughs). Rewrote the note.
