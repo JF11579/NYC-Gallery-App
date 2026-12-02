@@ -248,6 +248,19 @@ a bounce. Visitors landing directly on an inner page were never counted at all.
   meanwhile.
 - In the Ads UI the conversion action is still named "Page view conversion" —
   worth renaming (e.g. "Gallery interaction"). Bidding strategy not yet reviewed.
+- **2026-12-02 check (last 30 days, ~Nov 2 - Dec 1):** $31.82 spent, 474 clicks
+  (~$0.07 each), 44.7K impressions, Performance Max, Maximize conversions, $1/day,
+  "Limited by budget". Asset group "Eligible" (was Limited in Oct); all 6 sitelinks Eligible.
+- **The 10/23 conversion fix never reached bidding.** Change history: on 2026-07-14 the
+  GA4-imported `user_engagement` event was made the Primary conversion and our site tag
+  ("Page view") set to Secondary (observe only). `user_engagement` fires for almost any
+  visit of a few seconds, so Ads reports 326 conversions / 68% conv. rate and optimizes
+  for that. Our site tag (real gallery interactions) recorded **3 in 30 days** (last Nov 15),
+  i.e. ~$10 per real interaction from ads.
+- 2026-12-02: renamed the site tag "Page view" -> **"Gallery interaction"** (ID 7652011865).
+  Still Secondary. Bidding not changed, decision pending with Joe.
+- Sitelink text is out of date: "Filter by Borough" / "Filter by borough, style, or hours"
+  (now a neighborhood menu, no style filter) and "300+ locations" (now ~950).
 - Earlier (July 2026): targeting fixed; landing page changed so the map leads and
   signup asks only appear after the visitor scrolls (addressing an ~89% instant bounce).
 
@@ -306,11 +319,10 @@ a bounce. Visitors landing directly on an inner page were never counted at all.
 
 - [ ] **~2026-10-30:** read GA4 Reports → Engagement → Events with a week of real
       data. What do engaged visitors do? Which galleries/boroughs? Map or list?
-- [ ] **~2026-10-30:** check Google Ads spend, CPC and conversions after the
-      conversion change.
-- [ ] **~2026-10-28:** confirm the asset group and 6 sitelinks passed review
-      (Assets → status column) and impressions recovered.
-- [ ] Rename the Ads conversion action; review the campaign's bidding strategy.
+- [x] 2026-12-02: Google Ads checked (see Google Ads section). Asset group + sitelinks
+      Eligible; conversion action renamed "Gallery interaction".
+- [ ] Ads decision: bidding optimizes for GA4 `user_engagement` (weak signal); only 3 real
+      interactions/month from ads. Options: keep, switch primary to Gallery interaction, or pause.
 - [ ] AdSense rejected `nycgallerytracker.com` 2026-11-06 ("Low value content").
       Hold the re-review until indexing, inbound links and returning visitors improve.
 - [x] 2026-12-02 Search Console (data to 11/26): **29 indexed** (was 3 on 10/23), 22 not.
