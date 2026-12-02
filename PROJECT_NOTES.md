@@ -97,9 +97,10 @@ Check r/nycart's self-promotion rules first.
 > If you know a gallery that's missing, or one whose hours are wrong, tell me and
 > I'll fix it.
 
-The holiday page's "What to expect" section also claims many galleries close between
-Christmas and New Year's; that's general knowledge, not our data. Revisit after the
-Dec 18 run.
+12/2: removed the holiday page's unverified "most galleries close Christmas to New
+Year's" claims (intro, What to expect, and the "assume many galleries will be closed"
+placeholders). After the Dec 18/26 runs, the page can say what galleries actually did.
+Still general knowledge, not data: the December and January lines in "What to expect".
 
 ## Map improvements from Joe's own phone test (2026-11-30)
 
@@ -290,7 +291,7 @@ a bounce. Visitors landing directly on an inner page were never counted at all.
 
 ## Open follow-ups
 
-- [ ] **Fri 12/4 or Sat 12/5 morning:** post the short r/nycart draft (in "Holiday hours page" above).
+- [ ] 2026-12-02: Joe posting the short r/nycart draft now. Check replies for missing galleries / wrong hours.
 - [ ] **~2026-12-07:** in GA4, check whether people use the new map features
       (`locate_me`, `locate_hint_tap`, `area_filter`, `legend_toggle`).
 - [ ] **~Dec 18 holiday-hours run:** consider also saving opening times, so the map can

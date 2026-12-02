@@ -145,7 +145,7 @@ def main():
                 body = ("<p>Galleries post holiday hours on Google about a week ahead. "
                         "We'll fill this in around "
                         f"{(day - timedelta(days=6)).strftime('%B %-d')}. Until then, "
-                        "assume many galleries will be closed.</p>")
+                        "check a gallery's own website before making a special trip.</p>")
             sections.append(head + "\n" + body)
             continue
         lines = [head,
@@ -214,8 +214,8 @@ def main():
     body = f"""    <h1>NYC art galleries over the holidays</h1>
     <p class="intro">If you're in New York between Thanksgiving and New Year's, the city's
     art galleries are one of the best free things to do: warm, quiet, never ticketed, and
-    often a few blocks from the crowds. The catch is the calendar. Galleries close on the
-    holidays, and plenty take a longer break between Christmas and New Year's.</p>
+    often a few blocks from the crowds. The catch is the calendar: galleries close on some
+    holidays, and hours can change all through the season.</p>
     <p>This page tracks it. We follow {total} walk-in galleries across the five boroughs,
     and we check the holiday hours each one posts on Google. Google only shows holiday hours
     about a week ahead, so each holiday below fills in as it gets close.</p>
@@ -231,9 +231,10 @@ def main():
     <p><strong>December.</strong> The first three weeks are a good time to go. Shows are
     up, openings slow down and the rooms are quiet. Many exhibitions close around the middle
     of the month, and some galleries spend the last weeks of December between shows.</p>
-    <p><strong>Christmas to New Year's.</strong> This is when the most galleries are closed.
-    Some shut for the whole week. The ones that stay open often run shorter hours. Check
-    before you make a special trip.</p>
+    <p><strong>Christmas to New Year's.</strong> We don't know yet how many galleries will
+    close. Google shows holiday hours only about a week ahead, so each day in the list
+    above fills in from what galleries actually post. Until then, check a gallery's own
+    website before you make a special trip.</p>
     <p><strong>January.</strong> The new season starts in the second week of January, with
     a run of openings, usually on Thursday evenings.</p>
 
