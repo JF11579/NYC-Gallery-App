@@ -76,14 +76,14 @@ First run: Thanksgiving 112 closed / 0 open; Black Friday 79 closed / 3 open.
 Normal week: open Fri 97%, Thu 96%, Sat 80%, Mon 35%, Sun 29%.
 Indexing requested 11/24. Linked from homepage, footer, visitor guide, sitemap.
 Promotion: r/nycart post drafted 11/24 (lead with the Thanksgiving numbers, link the page, ask what galleries are missing); post ~11/25.
-**Not posted as of 11/30.** Redrafted 11/30 for December (Thanksgiving as a finding, then
+**Not posted as of 11/30.** Redrafted 11/30 for December, map paragraph added 12/2 (Thanksgiving as a finding, then
 what to expect). Joe wants it up before Thu 12/3. Check r/nycart's self-promotion
 rules first. Draft:
 
 > **Title:** I tracked holiday hours for 956 NYC galleries. On Thanksgiving, not one
 > said it would be open. Here's what to expect for the rest of December.
 >
-> I run a free map of NYC's walk-in galleries (nycgallerytracker.com). Last week I
+> I run a free map of NYC's walk-in galleries (nycgallerytracker.com). A week ago I
 > pulled the holiday hours every gallery posts on Google, to see what's actually open
 > between Thanksgiving and New Year's.
 >
@@ -106,6 +106,11 @@ rules first. Draft:
 >
 > The full page lists every gallery by holiday:
 > https://nycgallerytracker.com/nyc-art-galleries-holidays.html
+>
+> The map itself now shows which galleries are open today (closed ones are hollow
+> rings), so on a Sunday or Monday you can see at a glance where to go. You can also
+> jump straight to a neighborhood like Chelsea or Bushwick, and tap the location button
+> to see what's near you.
 >
 > Two questions for this sub:
 > 1. Which galleries am I missing? Readers here have already caught the Upper East
