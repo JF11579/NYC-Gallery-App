@@ -291,7 +291,8 @@ a bounce. Visitors landing directly on an inner page were never counted at all.
 
 ## Open follow-ups
 
-- [ ] 2026-12-02: Joe posting the short r/nycart draft now. Check replies for missing galleries / wrong hours.
+- [x] 2026-12-02: short r/nycart post is up (open-today map + location button + missing-galleries ask).
+- [ ] **~2026-12-03/04:** read r/nycart replies; add missing galleries, fix wrong hours.
 - [ ] **~2026-12-07:** in GA4, check whether people use the new map features
       (`locate_me`, `locate_hint_tap`, `area_filter`, `legend_toggle`).
 - [ ] **~Dec 18 holiday-hours run:** consider also saving opening times, so the map can
