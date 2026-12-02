@@ -313,7 +313,16 @@ a bounce. Visitors landing directly on an inner page were never counted at all.
 - [ ] Rename the Ads conversion action; review the campaign's bidding strategy.
 - [ ] AdSense rejected `nycgallerytracker.com` 2026-11-06 ("Low value content").
       Hold the re-review until indexing, inbound links and returning visitors improve.
-- [ ] Re-check Search Console indexed count.
+- [x] 2026-12-02 Search Console (data to 11/26): **29 indexed** (was 3 on 10/23), 22 not.
+      20 are "Discovered - not indexed" and never crawled: bronx, bushwick, dumbo,
+      east-village, manhattan, soho, staten-island, tribeca, upper-east-side, williamsburg
+      area pages; /new-shows/ index + 7 weekly pages; privacy; routes/williamsburg.
+      2 are "alternate with canonical" (fine). All 20 are in sitemap.xml and linked from
+      the homepage, so it's crawl priority, not a site bug.
+      Search, last 28 days: 104 clicks, 2.84K impressions, avg position ~11.
+      Top pages: holidays page 38 clicks (Thanksgiving spike 11/26-27), galleries/chelsea 24,
+      home 19, routes/chelsea 5, routes/soho 5.
+- [ ] Re-check Search Console ~2026-12-16: did the 20 waiting pages get crawled?
 - [ ] Review the homepage as a first-time visitor (phone) — why do people leave in seconds?
 - [x] 2026-10-23: homepage Queens note claimed "nearly as many galleries as Brooklyn";
       data showed 5 vs 55 (data correct, no mis-tagged boroughs). Rewrote the note.
