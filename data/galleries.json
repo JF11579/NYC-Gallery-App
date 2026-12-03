@@ -9815,23 +9815,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.98974,
-          40.721271
-        ]
-      },
-      "properties": {
-        "name": "O\u2019Flaherty\u2019s",
-        "address": "165 Allen St, New York, NY 10002",
-        "url": "https://oflahertysnyc.com/",
-        "borough": "Manhattan",
-        "last_updated": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -73.997886,
           40.725309
         ]
@@ -16249,6 +16232,261 @@
         "name": "Gallery L'Artelier",
         "address": "790 Madison Ave #401, New York, NY 10065",
         "url": "https://www.gallerylartelier.com/exhibitions",
+        "borough": "Manhattan",
+        "last_updated": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.007409,
+          40.745945
+        ]
+      },
+      "properties": {
+        "name": "David Zwirner",
+        "address": "533 W 19th St, New York, NY 10011",
+        "url": "https://www.davidzwirner.com/",
+        "borough": "Manhattan",
+        "last_updated": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.007247,
+          40.746704
+        ]
+      },
+      "properties": {
+        "name": "David Zwirner",
+        "address": "537 W 20th St, New York, NY 10011",
+        "url": "https://www.davidzwirner.com/",
+        "borough": "Manhattan",
+        "last_updated": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.006736,
+          40.74765
+        ]
+      },
+      "properties": {
+        "name": "Hauser & Wirth",
+        "address": "542 W 22nd St, New York, NY 10011",
+        "url": "http://www.hauserwirth.com/",
+        "borough": "Manhattan",
+        "last_updated": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.005086,
+          40.744373
+        ]
+      },
+      "properties": {
+        "name": "Hauser & Wirth",
+        "address": "443 W 18th St, New York, NY 10011",
+        "url": "https://www.hauserwirth.com/",
+        "borough": "Manhattan",
+        "last_updated": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.006261,
+          40.746368
+        ]
+      },
+      "properties": {
+        "name": "Jack Shainman Gallery",
+        "address": "513 W 20th St, New York, NY 10011",
+        "url": "http://www.jackshainman.com/",
+        "borough": "Manhattan",
+        "last_updated": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.999196,
+          40.719553
+        ]
+      },
+      "properties": {
+        "name": "times",
+        "address": "151 Lafayette St 4th Floor, New York, NY 10013",
+        "url": "https://timesny.org/",
+        "borough": "Manhattan",
+        "last_updated": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.991601,
+          40.727869
+        ]
+      },
+      "properties": {
+        "name": "Grey Art Museum",
+        "address": "18 Cooper Sq, New York, NY 10003",
+        "url": "http://greyartmuseum.nyu.edu/",
+        "borough": "Manhattan",
+        "last_updated": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.000545,
+          40.720506
+        ]
+      },
+      "properties": {
+        "name": "Gallery 456 / Chinese American Arts Council",
+        "address": "456 Broadway 3rd Floor, New York, NY 10013",
+        "url": "http://www.caacarts.org/",
+        "borough": "Manhattan",
+        "last_updated": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.002922,
+          40.750619
+        ]
+      },
+      "properties": {
+        "name": "Olney Gleason",
+        "address": "509 W 27th St, New York, NY 10001",
+        "url": "http://www.olneygleason.com/",
+        "borough": "Manhattan",
+        "last_updated": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.002456,
+          40.750402
+        ]
+      },
+      "properties": {
+        "name": "Olney Gleason",
+        "address": "297 10th Ave, New York, NY 10001",
+        "url": "http://www.olneygleason.com/",
+        "borough": "Manhattan",
+        "last_updated": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.005927,
+          40.750695
+        ]
+      },
+      "properties": {
+        "name": "Printed Matter",
+        "address": "231 11th Ave, New York, NY 10001",
+        "url": "http://www.printedmatter.org/",
+        "borough": "Manhattan",
+        "last_updated": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.002775,
+          40.717412
+        ]
+      },
+      "properties": {
+        "name": "Mmuseumm",
+        "address": "4 Cortlandt Alley, New York, NY 10013",
+        "url": "http://mmuseumm.com/",
+        "borough": "Manhattan",
+        "last_updated": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.002775,
+          40.717412
+        ]
+      },
+      "properties": {
+        "name": "Marge",
+        "address": "4 Cortlandt Alley, New York, NY 10013",
+        "url": "https://www.marge.gallery/",
+        "borough": "Manhattan",
+        "last_updated": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.001442,
+          40.717924
+        ]
+      },
+      "properties": {
+        "name": "LOMEX",
+        "address": "89 Walker St #2R, New York, NY 10013",
+        "url": "http://www.lomex.gallery/",
+        "borough": "Manhattan",
+        "last_updated": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0041,
+          40.749083
+        ]
+      },
+      "properties": {
+        "name": "Pace Gallery",
+        "address": "510 W 25th St, New York, NY 10001",
+        "url": "http://www.pacegallery.com/",
         "borough": "Manhattan",
         "last_updated": ""
       }

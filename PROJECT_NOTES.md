@@ -58,6 +58,18 @@ to stay. Google's indexing decisions and visitor behaviour are both measuring th
   Cohan (= James Cohan, same address), an office, a public sculpture, a brand
   pop-up, two showrooms. 222 "check" candidates (no regular hours on Google) were
   left off per the walk-in rule; some may be real galleries with missing hours.
+- **2026-12-03:** a reader emailed 11/25 (hello@, landed in Promotions) with fixes.
+  **+14, -1 -> 970.** Added: Grey Art Museum, times (151 Lafayette), Gallery 456 /
+  CAAC, Olney Gleason (509 W 27th + 297 10th Ave), Marge (stairwell, 4 Cortlandt
+  Alley), Mmuseumm (weekend-only), Printed Matter (Google calls it a bookstore), and
+  second/third locations for Zwirner (533 W 19th, 537 W 20th), Hauser & Wirth
+  (542 W 22nd, 443 W 18th), Pace (510 W 25th), Shainman (513 W 20th), LOMEX
+  (89 Walker #2R). Removed O'Flaherty's (website now redirects to an unrelated
+  business). D Lan and Mignoni were already in from the 11/24 run.
+  Map bug fixed: pins at the same point but with different address spellings
+  ("105 Henry St 5 Basement" vs "Store 5") drew two stacked pins and only the top
+  one was clickable. buildingKey now strips "basement", and groupByBuilding also
+  merges pins at identical coordinates (2 stacked pins -> 0).
 - Places key lives in `.env` (git-ignored), Google Cloud project Data11579,
   Places API (New).
 - Follow-up: reply on Reddit with the update and ask what's still missing.

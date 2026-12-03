@@ -7824,18 +7824,6 @@
    },
    "status": "OPERATIONAL"
   },
-  "O’Flaherty’s|165 Allen St, New York, NY 10002": {
-   "open_days": [
-    0,
-    3,
-    4,
-    5,
-    6
-   ],
-   "place_id": "ChIJ4SWUxGhZwokRjXIRMaWgn9I",
-   "special": {},
-   "status": "OPERATIONAL"
-  },
   "PAGE (NYC)|218 Centre St, New York, NY 10013": {
    "open_days": [
     4,
@@ -11734,6 +11722,183 @@
     6
    ],
    "place_id": "ChIJn1K9TDJawokReSrf6lk1Xck",
+   "special": {},
+   "status": "OPERATIONAL"
+  },
+  "David Zwirner|533 W 19th St, New York, NY 10011": {
+   "open_days": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "place_id": "ChIJMf7Re8dZwokRJ0Nyj2IixlM",
+   "special": {},
+   "status": "OPERATIONAL"
+  },
+  "David Zwirner|537 W 20th St, New York, NY 10011": {
+   "open_days": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "place_id": "ChIJuYA-g8dZwokRivxF7WU9wOw",
+   "special": {},
+   "status": "OPERATIONAL"
+  },
+  "Hauser & Wirth|542 W 22nd St, New York, NY 10011": {
+   "open_days": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "place_id": "ChIJZfiZaMdZwokRv14ZZ3Egb-Y",
+   "special": {},
+   "status": "OPERATIONAL"
+  },
+  "Hauser & Wirth|443 W 18th St, New York, NY 10011": {
+   "open_days": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "place_id": "ChIJqeGm97NZwokREszF3nREvYQ",
+   "special": {},
+   "status": "OPERATIONAL"
+  },
+  "Jack Shainman Gallery|513 W 20th St, New York, NY 10011": {
+   "open_days": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "place_id": "ChIJEdPyfrhZwokRqChC6p_saiw",
+   "special": {},
+   "status": "OPERATIONAL"
+  },
+  "times|151 Lafayette St 4th Floor, New York, NY 10013": {
+   "open_days": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "place_id": "ChIJ0UeCLktZwokRxWvQ3vhHpMk",
+   "special": {},
+   "status": "OPERATIONAL"
+  },
+  "Grey Art Museum|18 Cooper Sq, New York, NY 10003": {
+   "open_days": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "place_id": "ChIJT3Dfj5BZwokR7eP67tK4ZO0",
+   "special": {},
+   "status": "OPERATIONAL"
+  },
+  "Gallery 456 / Chinese American Arts Council|456 Broadway 3rd Floor, New York, NY 10013": {
+   "open_days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "place_id": "ChIJKUg_1YtZwokRpqPqOza1J5Y",
+   "special": {},
+   "status": "OPERATIONAL"
+  },
+  "Olney Gleason|509 W 27th St, New York, NY 10001": {
+   "open_days": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "place_id": "ChIJ48MCQgBZwokRM1Ic_sCU4Zg",
+   "special": {},
+   "status": "OPERATIONAL"
+  },
+  "Olney Gleason|297 10th Ave, New York, NY 10001": {
+   "open_days": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "place_id": "ChIJY7QdFQBZwokR-Xo0vttxQMk",
+   "special": {},
+   "status": "OPERATIONAL"
+  },
+  "Printed Matter|231 11th Ave, New York, NY 10001": {
+   "open_days": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "place_id": "ChIJLQJnarhZwokRHJ0KgCtCSdA",
+   "special": {},
+   "status": "OPERATIONAL"
+  },
+  "Mmuseumm|4 Cortlandt Alley, New York, NY 10013": {
+   "open_days": [
+    0,
+    6
+   ],
+   "place_id": "ChIJLXIkkiBawokRZ-jyLb-PVZ8",
+   "special": {},
+   "status": "OPERATIONAL"
+  },
+  "Marge|4 Cortlandt Alley, New York, NY 10013": {
+   "open_days": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "place_id": null,
+   "special": {},
+   "status": "OPERATIONAL"
+  },
+  "LOMEX|89 Walker St #2R, New York, NY 10013": {
+   "open_days": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "place_id": null,
+   "special": {},
+   "status": "OPERATIONAL"
+  },
+  "Pace Gallery|510 W 25th St, New York, NY 10001": {
+   "open_days": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "place_id": null,
    "special": {},
    "status": "OPERATIONAL"
   }
