@@ -350,6 +350,17 @@ a bounce. Visitors landing directly on an inner page were never counted at all.
 
 ## Open follow-ups
 
+**Session 2026-12-03 summary:** 5 Brooklyn outreach emails sent; reader fixes (+14
+galleries, map stacked-pin bug, 970 total); homepage count now "more than 950";
+outreach spreadsheet rebuilt (local file, 970 galleries, 20 sent); GA4 fixed on all
+pages; weekly digest links to our pages (gallery anchors + UTM); Ads YouTube goals
+removed. Next:
+- [ ] **Mon 12/7 onward:** GA4 traffic from source `digest`: did the new email bring visits?
+- [ ] Next outreach batch from the spreadsheet (162 unsent Wave 1); mark Sent column.
+- [ ] Any reply from the reader who sent fixes (thank-you sent 12/3)?
+- [ ] ~12/17: GA4 Pages report, first real numbers for area/holiday/route pages; which
+      countries engage (consider excluding junk countries in Ads).
+
 - [x] 2026-12-02: short r/nycart post is up (open-today map + location button + missing-galleries ask).
 - [ ] **~2026-12-03/04:** read r/nycart replies; add missing galleries, fix wrong hours.
 - [x] 2026-12-03: new map features barely used so far (area_filter 3 users, locate_me 2).
