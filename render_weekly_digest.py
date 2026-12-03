@@ -28,6 +28,7 @@ import requests
 
 from render_area_pages import assign_neighborhood, slugify
 from render_digest_pages import load_new_titles, short
+from site_common import gallery_anchor
 
 DATA_PATH = Path("data/galleries.json")
 API_URL = "https://api.buttondown.com/v1/emails"
@@ -117,7 +118,8 @@ def render_body(new_shows, titles=None, today=None):
         lines += ["### New this week", ""]
         for p, head in picks:
             label, path = area_of(p)
-            lines.append(f"- **[{p['name']}]({tracked(path, today)})**: “{short(head)}” ({label})")
+            anchor = gallery_anchor(p["name"], p.get("address", ""))
+            lines.append(f"- **[{p['name']}]({tracked(path, today)}#{anchor})**: “{short(head)}” ({label})")
         lines.append("")
     counts = {}
     for p in new_shows:

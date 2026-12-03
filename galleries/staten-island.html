@@ -73,7 +73,8 @@
     section.about p { color:#333; }
     ul.galleries { list-style:none; padding:0; }
     ul.galleries li { background:#fff; border:1px solid #e5e5e5; border-radius:8px;
-                       padding:12px 14px; margin-bottom:8px; }
+                       padding:12px 14px; margin-bottom:8px; scroll-margin-top:16px; }
+    ul.galleries li:target { border:2px solid var(--blue); background:#eef4fd; }
     ul.galleries strong { display:inline; }
     .meta { display:block; color:#666; font-size:.9rem; margin-top:2px; }
     .new { background:#2e7d32; color:#fff; font-size:.72rem; font-weight:700;
@@ -92,8 +93,8 @@
     <p class="intro">Staten Island's art scene is small but real, centered on the Snug Harbor Cultural Center on the borough's north shore.</p>
     <p class="count">2 galleries · green = new show this week</p>
     <ul class="galleries">
-            <li><span class="new">New show</span> <strong>Newhouse Center for Contemporary Art</strong><span class="meta">Staten Island · 1000 Richmond Terrace, Staten Island, NY</span> — <a href="https://www.snug-harbor.org" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Staten Island Museum</strong><span class="meta">Staten Island · 75 Stuyvesant Pl, Staten Island, NY</span> — <a href="https://statenislandmuseum.org" target="_blank" rel="noopener">website ↗</a></li>
+            <li id="newhouse-center-for-contemporary-art-1000"><span class="new">New show</span> <strong>Newhouse Center for Contemporary Art</strong><span class="meta">Staten Island · 1000 Richmond Terrace, Staten Island, NY</span> — <a href="https://www.snug-harbor.org" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="staten-island-museum-75"><strong>Staten Island Museum</strong><span class="meta">Staten Island · 75 Stuyvesant Pl, Staten Island, NY</span> — <a href="https://statenislandmuseum.org" target="_blank" rel="noopener">website ↗</a></li>
     </ul>
     <a class="back" href="/">← See all of these on the interactive map</a>
     <section class="about">

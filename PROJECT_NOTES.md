@@ -192,7 +192,9 @@ own website, and sent ~5 visits a month to our site. Now every link points to ou
 pages, tagged `utm_source=digest&utm_medium=email&utm_campaign=digest-YYYY-MM-DD`:
 this week's archive page at the top; "New this week": up to 12 galleries with a new
 show title (shop/fair/fundraising/press headings filtered out, one per area in turn);
-then counts per neighborhood, each linking its area page. The workflow waits 120s
+then counts per neighborhood, each linking its area page. Highlight links jump to the
+gallery itself: area pages give each gallery `id=gallery_anchor(name, address)`
+(site_common.py, name slug + street number) and highlight it with `:target`. The workflow waits 120s
 before sending so the archive page is deployed. Preview without sending:
 `python3 render_weekly_digest.py --preview`. Check GA4 (Traffic acquisition,
 source "digest") after the 12/7 send.

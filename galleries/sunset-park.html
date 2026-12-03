@@ -113,7 +113,8 @@
     section.about p { color:#333; }
     ul.galleries { list-style:none; padding:0; }
     ul.galleries li { background:#fff; border:1px solid #e5e5e5; border-radius:8px;
-                       padding:12px 14px; margin-bottom:8px; }
+                       padding:12px 14px; margin-bottom:8px; scroll-margin-top:16px; }
+    ul.galleries li:target { border:2px solid var(--blue); background:#eef4fd; }
     ul.galleries strong { display:inline; }
     .meta { display:block; color:#666; font-size:.9rem; margin-top:2px; }
     .new { background:#2e7d32; color:#fff; font-size:.72rem; font-weight:700;
@@ -132,12 +133,12 @@
     <p class="intro">Sunset Park's galleries cluster in the huge converted warehouses near the waterfront, where artists and small galleries share floors with studios, makers and light industry.</p>
     <p class="count">6 galleries · green = new show this week</p>
     <ul class="galleries">
-            <li><span class="new">New show</span> <strong>Eche Verde</strong><span class="meta">Brooklyn · 254 36th St Ste B541, Brooklyn, NY 11232</span> — <a href="https://eche-verde.square.site/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Art By City Brooklyn</strong><span class="meta">Brooklyn · 254 36th St 2nd Floor, #C255, Brooklyn, NY 11232</span> — <a href="https://brooklyn.artby.city/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Court Tree Collective</strong><span class="meta">Brooklyn · 51 35th Street Building 5, suite B235, 2nd floor, Brooklyn, NY 11232</span> — <a href="http://www.courttree.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>PELLE</strong><span class="meta">Brooklyn · 13 42nd St, Brooklyn, NY 11232</span> — <a href="http://www.pelledesigns.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Tanya Weddemire Gallery</strong><span class="meta">Brooklyn · 254 36th St Suite C257, Brooklyn, NY 11232</span> — <a href="http://www.tanyaweddemiregallery.org/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Ubu Gallery</strong><span class="meta">Brooklyn · 68 35th St, Brooklyn, NY 11232</span> — <a href="http://www.ubugallery.com/" target="_blank" rel="noopener">website ↗</a></li>
+            <li id="eche-verde-254"><span class="new">New show</span> <strong>Eche Verde</strong><span class="meta">Brooklyn · 254 36th St Ste B541, Brooklyn, NY 11232</span> — <a href="https://eche-verde.square.site/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="art-by-city-brooklyn-254"><strong>Art By City Brooklyn</strong><span class="meta">Brooklyn · 254 36th St 2nd Floor, #C255, Brooklyn, NY 11232</span> — <a href="https://brooklyn.artby.city/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="court-tree-collective-51"><strong>Court Tree Collective</strong><span class="meta">Brooklyn · 51 35th Street Building 5, suite B235, 2nd floor, Brooklyn, NY 11232</span> — <a href="http://www.courttree.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="pelle-13"><strong>PELLE</strong><span class="meta">Brooklyn · 13 42nd St, Brooklyn, NY 11232</span> — <a href="http://www.pelledesigns.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="tanya-weddemire-gallery-254"><strong>Tanya Weddemire Gallery</strong><span class="meta">Brooklyn · 254 36th St Suite C257, Brooklyn, NY 11232</span> — <a href="http://www.tanyaweddemiregallery.org/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="ubu-gallery-68"><strong>Ubu Gallery</strong><span class="meta">Brooklyn · 68 35th St, Brooklyn, NY 11232</span> — <a href="http://www.ubugallery.com/" target="_blank" rel="noopener">website ↗</a></li>
     </ul>
     <a class="back" href="/">← See all of these on the interactive map</a>
     <section class="about">

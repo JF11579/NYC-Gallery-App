@@ -112,7 +112,8 @@
     section.about p { color:#333; }
     ul.galleries { list-style:none; padding:0; }
     ul.galleries li { background:#fff; border:1px solid #e5e5e5; border-radius:8px;
-                       padding:12px 14px; margin-bottom:8px; }
+                       padding:12px 14px; margin-bottom:8px; scroll-margin-top:16px; }
+    ul.galleries li:target { border:2px solid var(--blue); background:#eef4fd; }
     ul.galleries strong { display:inline; }
     .meta { display:block; color:#666; font-size:.9rem; margin-top:2px; }
     .new { background:#2e7d32; color:#fff; font-size:.72rem; font-weight:700;
@@ -131,12 +132,12 @@
     <p class="intro">The Bronx doesn't have the gallery-scene reputation of the other boroughs, but there's a real, active art community here for anyone paying attention.</p>
     <p class="count">6 galleries · green = new show this week</p>
     <ul class="galleries">
-            <li><span class="new">New show</span> <strong>Bronx Documentary Center Annex</strong><span class="meta">Bronx · 364 E 151st St, Bronx, NY 10455</span> — <a href="https://www.bronxdoc.org/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Bronx River Art Center</strong><span class="meta">Bronx · 32 W Fordham Rd, Bronx, NY</span> — <a href="https://bronxriverart.org" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Longwood Arts Project</strong><span class="meta">Bronx · 450 Grand Concourse, Bronx, NY</span> — <a href="https://bronxcouncilonthearts.org" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Mott Haven Art Gallery</strong><span class="meta">Bronx · 629 Melrose Ave, Bronx, NY 10455</span> — <a href="https://motthavenartgallery.wixsite.com/my-site-1" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>SCARS&amp;MAKEUP</strong><span class="meta">Bronx · 390 E 153rd St, Bronx, NY 10455</span></li>
-      <li><strong>The Bronx Museum of the Arts</strong><span class="meta">Bronx · 1040 Grand Concourse, Bronx, NY</span> — <a href="https://www.bronxmuseum.org" target="_blank" rel="noopener">website ↗</a></li>
+            <li id="bronx-documentary-center-annex-364"><span class="new">New show</span> <strong>Bronx Documentary Center Annex</strong><span class="meta">Bronx · 364 E 151st St, Bronx, NY 10455</span> — <a href="https://www.bronxdoc.org/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="bronx-river-art-center-32"><strong>Bronx River Art Center</strong><span class="meta">Bronx · 32 W Fordham Rd, Bronx, NY</span> — <a href="https://bronxriverart.org" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="longwood-arts-project-450"><strong>Longwood Arts Project</strong><span class="meta">Bronx · 450 Grand Concourse, Bronx, NY</span> — <a href="https://bronxcouncilonthearts.org" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="mott-haven-art-gallery-629"><strong>Mott Haven Art Gallery</strong><span class="meta">Bronx · 629 Melrose Ave, Bronx, NY 10455</span> — <a href="https://motthavenartgallery.wixsite.com/my-site-1" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="scars-makeup-390"><strong>SCARS&amp;MAKEUP</strong><span class="meta">Bronx · 390 E 153rd St, Bronx, NY 10455</span></li>
+      <li id="the-bronx-museum-of-the-arts-1040"><strong>The Bronx Museum of the Arts</strong><span class="meta">Bronx · 1040 Grand Concourse, Bronx, NY</span> — <a href="https://www.bronxmuseum.org" target="_blank" rel="noopener">website ↗</a></li>
     </ul>
     <a class="back" href="/">← See all of these on the interactive map</a>
     <section class="about">

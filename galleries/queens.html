@@ -153,7 +153,8 @@
     section.about p { color:#333; }
     ul.galleries { list-style:none; padding:0; }
     ul.galleries li { background:#fff; border:1px solid #e5e5e5; border-radius:8px;
-                       padding:12px 14px; margin-bottom:8px; }
+                       padding:12px 14px; margin-bottom:8px; scroll-margin-top:16px; }
+    ul.galleries li:target { border:2px solid var(--blue); background:#eef4fd; }
     ul.galleries strong { display:inline; }
     .meta { display:block; color:#666; font-size:.9rem; margin-top:2px; }
     .new { background:#2e7d32; color:#fff; font-size:.72rem; font-weight:700;
@@ -172,16 +173,16 @@
     <p class="intro">Queens punches far above its reputation, anchored by the Long Island City art district just one subway stop from Midtown Manhattan.</p>
     <p class="count">10 galleries · green = new show this week</p>
     <ul class="galleries">
-            <li><span class="new">New show</span> <strong>Culture Lab LIC</strong><span class="meta">Queens · 5-25 46th Ave, Long Island City, NY 11101</span> — <a href="https://www.culturelablic.org/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><span class="new">New show</span> <strong>Dorsky Gallery</strong><span class="meta">Queens · 11-03 45th Ave, Long Island City, NY</span> — <a href="https://www.dorsky.org" target="_blank" rel="noopener">website ↗</a></li>
-      <li><span class="new">New show</span> <strong>Flux Factory</strong><span class="meta">Queens · 39-31 29th St, Long Island City, NY</span> — <a href="https://fluxfactory.org" target="_blank" rel="noopener">website ↗</a></li>
-      <li><span class="new">New show</span> <strong>Loch Gallery at FryeWorks</strong><span class="meta">Queens · 21-10 43rd Ave #106, Long Island City, NY 11101</span> — <a href="https://www.instagram.com/lgfryeworks" target="_blank" rel="noopener">website ↗</a></li>
-      <li><span class="new">New show</span> <strong>Modernist Gallery</strong><span class="meta">Queens · 38-30 28th St, Long Island City, NY 11101</span> — <a href="http://www.themodernisthotelnyc.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><span class="new">New show</span> <strong>SculptureCenter</strong><span class="meta">Queens · 44-19 Purves St, Long Island City, NY</span> — <a href="https://www.sculpture-center.org" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>5-50 Gallery</strong><span class="meta">Queens · 5-50 51st Ave, Long Island City, NY 11101</span> — <a href="https://www.5-50gallery.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Lorimoto Gallery</strong><span class="meta">Queens · 16-23 Hancock St, Ridgewood, NY 11385, USA</span> — <a href="https://www.lorimoto.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>MoMA PS1</strong><span class="meta">Queens · 22-25 Jackson Ave, Long Island City, NY</span> — <a href="https://www.moma.org/ps1" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Paul Stamati Gallery</strong><span class="meta">Queens · 51-02 21st St, Long Island City, NY 11101</span> — <a href="http://stamati.com/" target="_blank" rel="noopener">website ↗</a></li>
+            <li id="culture-lab-lic-5"><span class="new">New show</span> <strong>Culture Lab LIC</strong><span class="meta">Queens · 5-25 46th Ave, Long Island City, NY 11101</span> — <a href="https://www.culturelablic.org/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="dorsky-gallery-11"><span class="new">New show</span> <strong>Dorsky Gallery</strong><span class="meta">Queens · 11-03 45th Ave, Long Island City, NY</span> — <a href="https://www.dorsky.org" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="flux-factory-39"><span class="new">New show</span> <strong>Flux Factory</strong><span class="meta">Queens · 39-31 29th St, Long Island City, NY</span> — <a href="https://fluxfactory.org" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="loch-gallery-at-fryeworks-21"><span class="new">New show</span> <strong>Loch Gallery at FryeWorks</strong><span class="meta">Queens · 21-10 43rd Ave #106, Long Island City, NY 11101</span> — <a href="https://www.instagram.com/lgfryeworks" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="modernist-gallery-38"><span class="new">New show</span> <strong>Modernist Gallery</strong><span class="meta">Queens · 38-30 28th St, Long Island City, NY 11101</span> — <a href="http://www.themodernisthotelnyc.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="sculpturecenter-44"><span class="new">New show</span> <strong>SculptureCenter</strong><span class="meta">Queens · 44-19 Purves St, Long Island City, NY</span> — <a href="https://www.sculpture-center.org" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="5-50-gallery-5"><strong>5-50 Gallery</strong><span class="meta">Queens · 5-50 51st Ave, Long Island City, NY 11101</span> — <a href="https://www.5-50gallery.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="lorimoto-gallery-16"><strong>Lorimoto Gallery</strong><span class="meta">Queens · 16-23 Hancock St, Ridgewood, NY 11385, USA</span> — <a href="https://www.lorimoto.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="moma-ps1-22"><strong>MoMA PS1</strong><span class="meta">Queens · 22-25 Jackson Ave, Long Island City, NY</span> — <a href="https://www.moma.org/ps1" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="paul-stamati-gallery-51"><strong>Paul Stamati Gallery</strong><span class="meta">Queens · 51-02 21st St, Long Island City, NY 11101</span> — <a href="http://stamati.com/" target="_blank" rel="noopener">website ↗</a></li>
     </ul>
     <a class="back" href="/">← See all of these on the interactive map</a>
     <section class="about">

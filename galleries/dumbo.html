@@ -339,7 +339,8 @@
     section.about p { color:#333; }
     ul.galleries { list-style:none; padding:0; }
     ul.galleries li { background:#fff; border:1px solid #e5e5e5; border-radius:8px;
-                       padding:12px 14px; margin-bottom:8px; }
+                       padding:12px 14px; margin-bottom:8px; scroll-margin-top:16px; }
+    ul.galleries li:target { border:2px solid var(--blue); background:#eef4fd; }
     ul.galleries strong { display:inline; }
     .meta { display:block; color:#666; font-size:.9rem; margin-top:2px; }
     .new { background:#2e7d32; color:#fff; font-size:.72rem; font-weight:700;
@@ -358,35 +359,35 @@
     <p class="intro">DUMBO packs a dense cluster of galleries and arts organizations into a few cobblestoned blocks beneath the Manhattan and Brooklyn Bridges.</p>
     <p class="count">29 galleries · green = new show this week</p>
     <ul class="galleries">
-            <li><span class="new">New show</span> <strong>A.I.R.</strong><span class="meta">Brooklyn · 155 Plymouth St, Brooklyn, NY 11201</span> — <a href="http://www.airgallery.org/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><span class="new">New show</span> <strong>ArtWise</strong><span class="meta">Brooklyn · 135 Plymouth St #412, Brooklyn, NY 11201</span> — <a href="http://artwise.co/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><span class="new">New show</span> <strong>Faith Art Gallery</strong><span class="meta">Brooklyn · 395 Jay St, Brooklyn, NY 11201, USA</span> — <a href="http://faithartgallerybrooklyn.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><span class="new">New show</span> <strong>Higher Pictures</strong><span class="meta">Brooklyn · 45 Main St #723, Brooklyn, NY 11201, USA</span> — <a href="http://www.higherpicturesgeneration.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><span class="new">New show</span> <strong>Janet Borden Inc</strong><span class="meta">Brooklyn · 91 Water St, Brooklyn, NY 11201, USA</span> — <a href="http://janetbordeninc.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><span class="new">New show</span> <strong>MIOS</strong><span class="meta">Brooklyn · 64 John St, Brooklyn, NY 11201</span> — <a href="https://miosnewyork.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><span class="new">New show</span> <strong>Springs Projects</strong><span class="meta">Brooklyn · 20 Jay St #311b, Brooklyn, NY 11201, USA</span> — <a href="https://www.instagram.com/springsprojects/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>AMR Art DUMBO</strong><span class="meta">Brooklyn · 53 Bridge St #706, Brooklyn, NY 11201, USA</span> — <a href="https://www.amrartdumbo.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Art in General</strong><span class="meta">Brooklyn · 145 Plymouth St, Brooklyn, NY 11201</span></li>
-      <li><strong>Baci Studio</strong><span class="meta">Brooklyn · 55 Anchorage Pl, Brooklyn, NY 11201, USA</span> — <a href="https://www.bacistudio.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Billie Elise</strong><span class="meta">Brooklyn · 145 Front St SHOP 12, Brooklyn, NY 11201, USA</span> — <a href="https://www.billieelise.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Black Brick Project</strong><span class="meta">Brooklyn · 17 N Oxford St, Brooklyn, NY 11205</span> — <a href="http://www.blackbrickproject.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Cierra Britton Gallery</strong><span class="meta">Brooklyn · 202b Plymouth St, Brooklyn, NY 11201, USA</span> — <a href="https://cierrabritton.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>CREATIVEBLOCH STUDIO &amp; GALLERY</strong><span class="meta">Brooklyn · 53 Bridge St 412 4th Floor, Brooklyn, NY 11201, USA</span> — <a href="http://www.creativebloch.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>CSB Fine Arts</strong><span class="meta">Brooklyn · 81 Prospect St Ste 104, Brooklyn, NY 11201</span> — <a href="https://csbfinearts.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Cuban Art Space</strong><span class="meta">Brooklyn · 20 Jay St #301, Brooklyn, NY 11201</span> — <a href="http://centerforcubanstudies.org/cubanartspace/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>DAZLART</strong><span class="meta">Brooklyn · 40-50 Clark St, Brooklyn, NY 11201</span> — <a href="http://dazlart.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Detritus Designs LLC</strong><span class="meta">Brooklyn · 50 Bridge St, Brooklyn, NY 11201, USA</span> — <a href="http://detritusartanddesign.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Dynomighty Design Inc.</strong><span class="meta">Brooklyn · 18 Bridge St #4G, Brooklyn, NY 11201, USA</span></li>
-      <li><strong>Elma</strong><span class="meta">Brooklyn · 216 Plymouth St, Brooklyn, NY 11201, USA</span></li>
-      <li><strong>Gallery Gaia</strong><span class="meta">Brooklyn · 79 Hudson Ave, Brooklyn, NY 11201, USA</span> — <a href="https://artindumbo.com/gallery/gallery-gaia/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Hudson Wilder</strong><span class="meta">Brooklyn · 142 Plymouth St, Brooklyn, NY 11201, USA</span> — <a href="https://hudsonwilder.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>John St Gallery</strong><span class="meta">Brooklyn · 70 John St, Brooklyn, NY 11201, USA</span> — <a href="http://johnst.nyc/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Main window</strong><span class="meta">Brooklyn · 1 Main St, Brooklyn, NY 11201, USA</span></li>
-      <li><strong>Mazlish</strong><span class="meta">Brooklyn · 65B Pearl St, Brooklyn, NY 11201</span> — <a href="http://www.mazlishwrightcontemporary.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Mirage Gallery</strong><span class="meta">Brooklyn · 8 Old Fulton St, Brooklyn, NY 11201</span> — <a href="http://www.mirage-galerie.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Stump Gallery</strong><span class="meta">Brooklyn · 70 John St, Brooklyn, NY 11201, USA</span> — <a href="https://stumpgallery.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>usagi</strong><span class="meta">Brooklyn · 163 Plymouth St, Brooklyn, NY 11201, USA</span> — <a href="http://usaginy.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>ZAROLAT</strong><span class="meta">Brooklyn · 140 Plymouth St, Brooklyn, NY 11201, USA</span> — <a href="https://www.zarolat.com/" target="_blank" rel="noopener">website ↗</a></li>
+            <li id="a-i-r-155"><span class="new">New show</span> <strong>A.I.R.</strong><span class="meta">Brooklyn · 155 Plymouth St, Brooklyn, NY 11201</span> — <a href="http://www.airgallery.org/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="artwise-135"><span class="new">New show</span> <strong>ArtWise</strong><span class="meta">Brooklyn · 135 Plymouth St #412, Brooklyn, NY 11201</span> — <a href="http://artwise.co/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="faith-art-gallery-395"><span class="new">New show</span> <strong>Faith Art Gallery</strong><span class="meta">Brooklyn · 395 Jay St, Brooklyn, NY 11201, USA</span> — <a href="http://faithartgallerybrooklyn.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="higher-pictures-45"><span class="new">New show</span> <strong>Higher Pictures</strong><span class="meta">Brooklyn · 45 Main St #723, Brooklyn, NY 11201, USA</span> — <a href="http://www.higherpicturesgeneration.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="janet-borden-inc-91"><span class="new">New show</span> <strong>Janet Borden Inc</strong><span class="meta">Brooklyn · 91 Water St, Brooklyn, NY 11201, USA</span> — <a href="http://janetbordeninc.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="mios-64"><span class="new">New show</span> <strong>MIOS</strong><span class="meta">Brooklyn · 64 John St, Brooklyn, NY 11201</span> — <a href="https://miosnewyork.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="springs-projects-20"><span class="new">New show</span> <strong>Springs Projects</strong><span class="meta">Brooklyn · 20 Jay St #311b, Brooklyn, NY 11201, USA</span> — <a href="https://www.instagram.com/springsprojects/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="amr-art-dumbo-53"><strong>AMR Art DUMBO</strong><span class="meta">Brooklyn · 53 Bridge St #706, Brooklyn, NY 11201, USA</span> — <a href="https://www.amrartdumbo.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="art-in-general-145"><strong>Art in General</strong><span class="meta">Brooklyn · 145 Plymouth St, Brooklyn, NY 11201</span></li>
+      <li id="baci-studio-55"><strong>Baci Studio</strong><span class="meta">Brooklyn · 55 Anchorage Pl, Brooklyn, NY 11201, USA</span> — <a href="https://www.bacistudio.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="billie-elise-145"><strong>Billie Elise</strong><span class="meta">Brooklyn · 145 Front St SHOP 12, Brooklyn, NY 11201, USA</span> — <a href="https://www.billieelise.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="black-brick-project-17"><strong>Black Brick Project</strong><span class="meta">Brooklyn · 17 N Oxford St, Brooklyn, NY 11205</span> — <a href="http://www.blackbrickproject.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="cierra-britton-gallery-202"><strong>Cierra Britton Gallery</strong><span class="meta">Brooklyn · 202b Plymouth St, Brooklyn, NY 11201, USA</span> — <a href="https://cierrabritton.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="creativebloch-studio-gallery-53"><strong>CREATIVEBLOCH STUDIO &amp; GALLERY</strong><span class="meta">Brooklyn · 53 Bridge St 412 4th Floor, Brooklyn, NY 11201, USA</span> — <a href="http://www.creativebloch.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="csb-fine-arts-81"><strong>CSB Fine Arts</strong><span class="meta">Brooklyn · 81 Prospect St Ste 104, Brooklyn, NY 11201</span> — <a href="https://csbfinearts.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="cuban-art-space-20"><strong>Cuban Art Space</strong><span class="meta">Brooklyn · 20 Jay St #301, Brooklyn, NY 11201</span> — <a href="http://centerforcubanstudies.org/cubanartspace/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="dazlart-40"><strong>DAZLART</strong><span class="meta">Brooklyn · 40-50 Clark St, Brooklyn, NY 11201</span> — <a href="http://dazlart.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="detritus-designs-llc-50"><strong>Detritus Designs LLC</strong><span class="meta">Brooklyn · 50 Bridge St, Brooklyn, NY 11201, USA</span> — <a href="http://detritusartanddesign.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="dynomighty-design-inc-18"><strong>Dynomighty Design Inc.</strong><span class="meta">Brooklyn · 18 Bridge St #4G, Brooklyn, NY 11201, USA</span></li>
+      <li id="elma-216"><strong>Elma</strong><span class="meta">Brooklyn · 216 Plymouth St, Brooklyn, NY 11201, USA</span></li>
+      <li id="gallery-gaia-79"><strong>Gallery Gaia</strong><span class="meta">Brooklyn · 79 Hudson Ave, Brooklyn, NY 11201, USA</span> — <a href="https://artindumbo.com/gallery/gallery-gaia/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="hudson-wilder-142"><strong>Hudson Wilder</strong><span class="meta">Brooklyn · 142 Plymouth St, Brooklyn, NY 11201, USA</span> — <a href="https://hudsonwilder.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="john-st-gallery-70"><strong>John St Gallery</strong><span class="meta">Brooklyn · 70 John St, Brooklyn, NY 11201, USA</span> — <a href="http://johnst.nyc/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="main-window-1"><strong>Main window</strong><span class="meta">Brooklyn · 1 Main St, Brooklyn, NY 11201, USA</span></li>
+      <li id="mazlish-65"><strong>Mazlish</strong><span class="meta">Brooklyn · 65B Pearl St, Brooklyn, NY 11201</span> — <a href="http://www.mazlishwrightcontemporary.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="mirage-gallery-8"><strong>Mirage Gallery</strong><span class="meta">Brooklyn · 8 Old Fulton St, Brooklyn, NY 11201</span> — <a href="http://www.mirage-galerie.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="stump-gallery-70"><strong>Stump Gallery</strong><span class="meta">Brooklyn · 70 John St, Brooklyn, NY 11201, USA</span> — <a href="https://stumpgallery.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="usagi-163"><strong>usagi</strong><span class="meta">Brooklyn · 163 Plymouth St, Brooklyn, NY 11201, USA</span> — <a href="http://usaginy.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="zarolat-140"><strong>ZAROLAT</strong><span class="meta">Brooklyn · 140 Plymouth St, Brooklyn, NY 11201, USA</span> — <a href="https://www.zarolat.com/" target="_blank" rel="noopener">website ↗</a></li>
     </ul>
     <a class="back" href="/">← See all of these on the interactive map</a>
     <section class="about">

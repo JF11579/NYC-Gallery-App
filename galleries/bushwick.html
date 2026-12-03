@@ -180,7 +180,8 @@
     section.about p { color:#333; }
     ul.galleries { list-style:none; padding:0; }
     ul.galleries li { background:#fff; border:1px solid #e5e5e5; border-radius:8px;
-                       padding:12px 14px; margin-bottom:8px; }
+                       padding:12px 14px; margin-bottom:8px; scroll-margin-top:16px; }
+    ul.galleries li:target { border:2px solid var(--blue); background:#eef4fd; }
     ul.galleries strong { display:inline; }
     .meta { display:block; color:#666; font-size:.9rem; margin-top:2px; }
     .new { background:#2e7d32; color:#fff; font-size:.72rem; font-weight:700;
@@ -199,19 +200,19 @@
     <p class="intro">Bushwick is Brooklyn's most concentrated artist-run gallery district, a sprawl of project spaces, studios, and non-profit galleries in former industrial buildings.</p>
     <p class="count">13 galleries · green = new show this week</p>
     <ul class="galleries">
-            <li><span class="new">New show</span> <strong>3RD ETHOS GALLERY</strong><span class="meta">Brooklyn · 184 Noll St #3, Brooklyn, NY 11237, USA</span> — <a href="https://linktr.ee/3rdethos" target="_blank" rel="noopener">website ↗</a></li>
-      <li><span class="new">New show</span> <strong>The Living Gallery</strong><span class="meta">Brooklyn · 1094 Broadway, Brooklyn, NY 11221, USA</span> — <a href="http://www.the-living-gallery.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>1329 Willoughby Galleries</strong><span class="meta">Brooklyn · 1329 Willoughby Ave, Brooklyn, NY 11237</span></li>
-      <li><strong>Arts and Rhymes Who Got Style wall</strong><span class="meta">Brooklyn · 786 Bushwick Ave, Brooklyn, NY 11221, USA</span></li>
-      <li><strong>C5BK</strong><span class="meta">Brooklyn · 5 Central Ave Space B, Brooklyn, NY 11206, USA</span> — <a href="http://c5bk.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>El Hase gallery</strong><span class="meta">Brooklyn · 234 Starr St, Brooklyn, NY 11237</span> — <a href="https://elhase.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Fann Gallery</strong><span class="meta">Brooklyn · 48 Menahan St, Brooklyn, NY 11221</span> — <a href="https://www.fann-gallery.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Lorimoto Gallery</strong><span class="meta">Queens · 16-23 Hancock St, Ridgewood, NY 11385, USA</span> — <a href="https://www.lorimoto.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Post Cube</strong><span class="meta">Brooklyn · 278 Woodbine St, Brooklyn, NY 11221</span></li>
-      <li><strong>RISK Gallery &amp; Boutique</strong><span class="meta">Brooklyn · 205 Central Ave, Brooklyn, NY 11221, USA</span> — <a href="http://riskgalleryboutique.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Skewville</strong><span class="meta">Brooklyn · 237 Starr St, Brooklyn, NY 11237, USA</span> — <a href="https://skewville.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Transmitter</strong><span class="meta">Brooklyn · 1329 Willoughby Ave, Brooklyn, NY 11237, USA</span> — <a href="http://www.transmitter.nyc/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Triggering DJ (Driving Prius Towards Me) Gallery</strong><span class="meta">Brooklyn · 1100 Broadway, Brooklyn, NY 11221</span> — <a href="https://triggeringdjgallery.com/" target="_blank" rel="noopener">website ↗</a></li>
+            <li id="3rd-ethos-gallery-184"><span class="new">New show</span> <strong>3RD ETHOS GALLERY</strong><span class="meta">Brooklyn · 184 Noll St #3, Brooklyn, NY 11237, USA</span> — <a href="https://linktr.ee/3rdethos" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="the-living-gallery-1094"><span class="new">New show</span> <strong>The Living Gallery</strong><span class="meta">Brooklyn · 1094 Broadway, Brooklyn, NY 11221, USA</span> — <a href="http://www.the-living-gallery.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="1329-willoughby-galleries-1329"><strong>1329 Willoughby Galleries</strong><span class="meta">Brooklyn · 1329 Willoughby Ave, Brooklyn, NY 11237</span></li>
+      <li id="arts-and-rhymes-who-got-style-wall-786"><strong>Arts and Rhymes Who Got Style wall</strong><span class="meta">Brooklyn · 786 Bushwick Ave, Brooklyn, NY 11221, USA</span></li>
+      <li id="c5bk-5"><strong>C5BK</strong><span class="meta">Brooklyn · 5 Central Ave Space B, Brooklyn, NY 11206, USA</span> — <a href="http://c5bk.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="el-hase-gallery-234"><strong>El Hase gallery</strong><span class="meta">Brooklyn · 234 Starr St, Brooklyn, NY 11237</span> — <a href="https://elhase.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="fann-gallery-48"><strong>Fann Gallery</strong><span class="meta">Brooklyn · 48 Menahan St, Brooklyn, NY 11221</span> — <a href="https://www.fann-gallery.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="lorimoto-gallery-16"><strong>Lorimoto Gallery</strong><span class="meta">Queens · 16-23 Hancock St, Ridgewood, NY 11385, USA</span> — <a href="https://www.lorimoto.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="post-cube-278"><strong>Post Cube</strong><span class="meta">Brooklyn · 278 Woodbine St, Brooklyn, NY 11221</span></li>
+      <li id="risk-gallery-boutique-205"><strong>RISK Gallery &amp; Boutique</strong><span class="meta">Brooklyn · 205 Central Ave, Brooklyn, NY 11221, USA</span> — <a href="http://riskgalleryboutique.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="skewville-237"><strong>Skewville</strong><span class="meta">Brooklyn · 237 Starr St, Brooklyn, NY 11237, USA</span> — <a href="https://skewville.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="transmitter-1329"><strong>Transmitter</strong><span class="meta">Brooklyn · 1329 Willoughby Ave, Brooklyn, NY 11237, USA</span> — <a href="http://www.transmitter.nyc/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="triggering-dj-driving-prius-towards-me-gallery-1100"><strong>Triggering DJ (Driving Prius Towards Me) Gallery</strong><span class="meta">Brooklyn · 1100 Broadway, Brooklyn, NY 11221</span> — <a href="https://triggeringdjgallery.com/" target="_blank" rel="noopener">website ↗</a></li>
     </ul>
     <a class="back" href="/">← See all of these on the interactive map</a>
     <section class="about">

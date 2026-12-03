@@ -122,7 +122,8 @@
     section.about p { color:#333; }
     ul.galleries { list-style:none; padding:0; }
     ul.galleries li { background:#fff; border:1px solid #e5e5e5; border-radius:8px;
-                       padding:12px 14px; margin-bottom:8px; }
+                       padding:12px 14px; margin-bottom:8px; scroll-margin-top:16px; }
+    ul.galleries li:target { border:2px solid var(--blue); background:#eef4fd; }
     ul.galleries strong { display:inline; }
     .meta { display:block; color:#666; font-size:.9rem; margin-top:2px; }
     .new { background:#2e7d32; color:#fff; font-size:.72rem; font-weight:700;
@@ -141,13 +142,13 @@
     <p class="intro">Red Hook is a waterfront peninsula of old warehouses and cobblestone streets, with a small, close-knit cluster of galleries along Van Brunt Street and the blocks toward the water.</p>
     <p class="count">7 galleries · green = new show this week</p>
     <ul class="galleries">
-            <li><span class="new">New show</span> <strong>Entrance / Red Hook</strong><span class="meta">Brooklyn · 113 Wolcott St, Brooklyn, NY 11231</span> — <a href="https://entrance.nyc/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><span class="new">New show</span> <strong>Kentler International Drawing Space</strong><span class="meta">Brooklyn · 353 Van Brunt St, Brooklyn, NY 11231</span> — <a href="http://www.kentlergallery.org/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Andrew Logan Projects</strong><span class="meta">Brooklyn · 384 Van Brunt St, Brooklyn, NY 11231</span> — <a href="https://www.andrewloganprojects.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Compére Collective</strong><span class="meta">Brooklyn · 351 Van Brunt St, Brooklyn, NY 11231</span> — <a href="http://www.realtycollective.com/compere-collective" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Duckworth Gallery</strong><span class="meta">Brooklyn · 169 Coffey St, Brooklyn, NY 11231</span></li>
-      <li><strong>Galerie Ground</strong><span class="meta">Brooklyn · 80 Richards St, Brooklyn, NY 11231</span> — <a href="https://www.galerieground.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>the wild horses of sable island gallery</strong><span class="meta">Brooklyn · 160 Imlay St, Brooklyn, NY 11231</span> — <a href="https://www.dutescoart.com/" target="_blank" rel="noopener">website ↗</a></li>
+            <li id="entrance-red-hook-113"><span class="new">New show</span> <strong>Entrance / Red Hook</strong><span class="meta">Brooklyn · 113 Wolcott St, Brooklyn, NY 11231</span> — <a href="https://entrance.nyc/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="kentler-international-drawing-space-353"><span class="new">New show</span> <strong>Kentler International Drawing Space</strong><span class="meta">Brooklyn · 353 Van Brunt St, Brooklyn, NY 11231</span> — <a href="http://www.kentlergallery.org/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="andrew-logan-projects-384"><strong>Andrew Logan Projects</strong><span class="meta">Brooklyn · 384 Van Brunt St, Brooklyn, NY 11231</span> — <a href="https://www.andrewloganprojects.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="comp-re-collective-351"><strong>Compére Collective</strong><span class="meta">Brooklyn · 351 Van Brunt St, Brooklyn, NY 11231</span> — <a href="http://www.realtycollective.com/compere-collective" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="duckworth-gallery-169"><strong>Duckworth Gallery</strong><span class="meta">Brooklyn · 169 Coffey St, Brooklyn, NY 11231</span></li>
+      <li id="galerie-ground-80"><strong>Galerie Ground</strong><span class="meta">Brooklyn · 80 Richards St, Brooklyn, NY 11231</span> — <a href="https://www.galerieground.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="the-wild-horses-of-sable-island-gallery-160"><strong>the wild horses of sable island gallery</strong><span class="meta">Brooklyn · 160 Imlay St, Brooklyn, NY 11231</span> — <a href="https://www.dutescoart.com/" target="_blank" rel="noopener">website ↗</a></li>
     </ul>
     <a class="back" href="/">← See all of these on the interactive map</a>
     <section class="about">

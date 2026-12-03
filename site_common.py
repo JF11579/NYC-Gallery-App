@@ -196,3 +196,12 @@ def site_footer(current=""):
       Missing a gallery or spotted a mistake? Email
       <a href="mailto:hello@nycgallerytracker.com">hello@nycgallerytracker.com</a>.</p>
     </footer>"""
+
+
+def gallery_anchor(name, address=""):
+    """Stable #anchor for one gallery on an area page: name slug plus street
+    number, so multi-location galleries (Zwirner, Pace) get distinct anchors.
+    The weekly email links to /galleries/<area>.html#<anchor>."""
+    slug = re.sub(r"[^a-z0-9]+", "-", (name or "").lower()).strip("-") or "gallery"
+    m = re.match(r"\s*(\d+)", address or "")
+    return f"{slug}-{m.group(1)}" if m else slug

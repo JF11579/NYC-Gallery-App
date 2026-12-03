@@ -35,7 +35,7 @@ import re
 from datetime import date, timedelta
 from pathlib import Path
 
-from site_common import GA_HEAD, site_footer
+from site_common import GA_HEAD, gallery_anchor, site_footer
 
 DATA_PATH = Path("data/galleries.json")
 INDEX_PATH = Path("index.html")
@@ -551,7 +551,7 @@ def render_page(area, borough, galleries, all_areas, cutoff):
         link = (f' — <a href="{esc(p["url"])}" target="_blank" rel="noopener">website ↗</a>'
                 if p.get("url") else "")
         cards.append(
-            f'<li>{badge}<strong>{esc(p["name"])}</strong>'
+            f'<li id="{gallery_anchor(p["name"], p.get("address", ""))}">{badge}<strong>{esc(p["name"])}</strong>'
             f'<span class="meta">{esc(p.get("borough",""))}{addr}</span>{link}</li>'
         )
         item = {"@type": "ListItem", "position": i,
@@ -628,7 +628,8 @@ def render_page(area, borough, galleries, all_areas, cutoff):
     section.about p {{ color:#333; }}
     ul.galleries {{ list-style:none; padding:0; }}
     ul.galleries li {{ background:#fff; border:1px solid #e5e5e5; border-radius:8px;
-                       padding:12px 14px; margin-bottom:8px; }}
+                       padding:12px 14px; margin-bottom:8px; scroll-margin-top:16px; }}
+    ul.galleries li:target {{ border:2px solid var(--blue); background:#eef4fd; }}
     ul.galleries strong {{ display:inline; }}
     .meta {{ display:block; color:#666; font-size:.9rem; margin-top:2px; }}
     .new {{ background:#2e7d32; color:#fff; font-size:.72rem; font-weight:700;

@@ -233,7 +233,8 @@
     section.about p { color:#333; }
     ul.galleries { list-style:none; padding:0; }
     ul.galleries li { background:#fff; border:1px solid #e5e5e5; border-radius:8px;
-                       padding:12px 14px; margin-bottom:8px; }
+                       padding:12px 14px; margin-bottom:8px; scroll-margin-top:16px; }
+    ul.galleries li:target { border:2px solid var(--blue); background:#eef4fd; }
     ul.galleries strong { display:inline; }
     .meta { display:block; color:#666; font-size:.9rem; margin-top:2px; }
     .new { background:#2e7d32; color:#fff; font-size:.72rem; font-weight:700;
@@ -252,24 +253,24 @@
     <p class="intro">Williamsburg helped launch Brooklyn's rise as an art destination, and it still holds a strong mix of galleries and creative spaces near the waterfront.</p>
     <p class="count">18 galleries · green = new show this week</p>
     <ul class="galleries">
-            <li><span class="new">New show</span> <strong>About Glamour</strong><span class="meta">Brooklyn · 310 Grand St, Brooklyn, NY 11211, USA</span> — <a href="http://www.aboutglamour.net/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><span class="new">New show</span> <strong>Pierogi Gallery</strong><span class="meta">Brooklyn · 177 N 9th St, Brooklyn, NY 11211, USA</span> — <a href="https://www.pierogi2000.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><span class="new">New show</span> <strong>Summertime</strong><span class="meta">Brooklyn · 145 Ainslie St, Brooklyn, NY 11211, USA</span> — <a href="http://www.summertimegallery.org/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><span class="new">New show</span> <strong>Zura Studios</strong><span class="meta">Brooklyn · 101-85 N 3rd St #108, Brooklyn, NY 11249</span> — <a href="https://zurastudios.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Abstrakt Studio &amp; Gallery</strong><span class="meta">Brooklyn · 58 S 6th St, Brooklyn, NY 11249, USA</span> — <a href="https://www.livelifeabstrakt.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>AM:PM GALLERY</strong><span class="meta">Brooklyn · 108 Marcy Ave, Brooklyn, NY 11211, USA</span> — <a href="http://www.ampmgallery.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Awita New York Studio</strong><span class="meta">Brooklyn · 274 S 2nd St, Brooklyn, NY 11211, USA</span> — <a href="http://www.awitanewyork.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Brooklyn Art Haus</strong><span class="meta">Brooklyn · 24 Marcy Ave, Brooklyn, NY 11211, USA</span> — <a href="http://www.bkarthaus.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Carrie Able Gallery</strong><span class="meta">Brooklyn · 409 Keap St, Brooklyn, NY 11211, USA</span> — <a href="http://carrieablegallery.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Choplet Ceramic Studio &amp; Gallery</strong><span class="meta">Brooklyn · 238 Grand St, Brooklyn, NY 11211, USA</span> — <a href="http://www.choplet.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Cooler Gallery</strong><span class="meta">Brooklyn · 325 Rutledge St, Brooklyn, NY 11211, USA</span> — <a href="http://www.cooler-gallery.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>EIDIA House / Plato's Cave</strong><span class="meta">Brooklyn · 14 Dunham Pl Basement Left, Brooklyn, NY 11249</span> — <a href="http://www.eidia.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Haco NYC</strong><span class="meta">Brooklyn · 31 Grand St, Brooklyn, NY 11249</span> — <a href="https://haconyc.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Not Another GALLERY!</strong><span class="meta">Brooklyn · 109 Broadway, Brooklyn, NY 11249</span> — <a href="https://www.notanothergallery.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Sculpture Terrace by Twelve Chairs Gallery</strong><span class="meta">Brooklyn · 205 Wythe Ave, Brooklyn, NY 11249, USA</span> — <a href="https://twelvechairsgallery.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Snow Gallery</strong><span class="meta">Brooklyn · 430 Graham Ave, Brooklyn, NY 11211</span> — <a href="http://snowgallerynyc.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Twelve Chairs Gallery</strong><span class="meta">Brooklyn · 101-85 N 3rd St #108, Brooklyn, NY 11249, USA</span> — <a href="https://twelvechairsgallery.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Underdonk</strong><span class="meta">Brooklyn · 297 Grand St, Brooklyn</span> — <a href="https://www.underdonk.com/" target="_blank" rel="noopener">website ↗</a></li>
+            <li id="about-glamour-310"><span class="new">New show</span> <strong>About Glamour</strong><span class="meta">Brooklyn · 310 Grand St, Brooklyn, NY 11211, USA</span> — <a href="http://www.aboutglamour.net/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="pierogi-gallery-177"><span class="new">New show</span> <strong>Pierogi Gallery</strong><span class="meta">Brooklyn · 177 N 9th St, Brooklyn, NY 11211, USA</span> — <a href="https://www.pierogi2000.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="summertime-145"><span class="new">New show</span> <strong>Summertime</strong><span class="meta">Brooklyn · 145 Ainslie St, Brooklyn, NY 11211, USA</span> — <a href="http://www.summertimegallery.org/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="zura-studios-101"><span class="new">New show</span> <strong>Zura Studios</strong><span class="meta">Brooklyn · 101-85 N 3rd St #108, Brooklyn, NY 11249</span> — <a href="https://zurastudios.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="abstrakt-studio-gallery-58"><strong>Abstrakt Studio &amp; Gallery</strong><span class="meta">Brooklyn · 58 S 6th St, Brooklyn, NY 11249, USA</span> — <a href="https://www.livelifeabstrakt.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="am-pm-gallery-108"><strong>AM:PM GALLERY</strong><span class="meta">Brooklyn · 108 Marcy Ave, Brooklyn, NY 11211, USA</span> — <a href="http://www.ampmgallery.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="awita-new-york-studio-274"><strong>Awita New York Studio</strong><span class="meta">Brooklyn · 274 S 2nd St, Brooklyn, NY 11211, USA</span> — <a href="http://www.awitanewyork.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="brooklyn-art-haus-24"><strong>Brooklyn Art Haus</strong><span class="meta">Brooklyn · 24 Marcy Ave, Brooklyn, NY 11211, USA</span> — <a href="http://www.bkarthaus.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="carrie-able-gallery-409"><strong>Carrie Able Gallery</strong><span class="meta">Brooklyn · 409 Keap St, Brooklyn, NY 11211, USA</span> — <a href="http://carrieablegallery.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="choplet-ceramic-studio-gallery-238"><strong>Choplet Ceramic Studio &amp; Gallery</strong><span class="meta">Brooklyn · 238 Grand St, Brooklyn, NY 11211, USA</span> — <a href="http://www.choplet.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="cooler-gallery-325"><strong>Cooler Gallery</strong><span class="meta">Brooklyn · 325 Rutledge St, Brooklyn, NY 11211, USA</span> — <a href="http://www.cooler-gallery.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="eidia-house-plato-s-cave-14"><strong>EIDIA House / Plato's Cave</strong><span class="meta">Brooklyn · 14 Dunham Pl Basement Left, Brooklyn, NY 11249</span> — <a href="http://www.eidia.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="haco-nyc-31"><strong>Haco NYC</strong><span class="meta">Brooklyn · 31 Grand St, Brooklyn, NY 11249</span> — <a href="https://haconyc.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="not-another-gallery-109"><strong>Not Another GALLERY!</strong><span class="meta">Brooklyn · 109 Broadway, Brooklyn, NY 11249</span> — <a href="https://www.notanothergallery.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="sculpture-terrace-by-twelve-chairs-gallery-205"><strong>Sculpture Terrace by Twelve Chairs Gallery</strong><span class="meta">Brooklyn · 205 Wythe Ave, Brooklyn, NY 11249, USA</span> — <a href="https://twelvechairsgallery.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="snow-gallery-430"><strong>Snow Gallery</strong><span class="meta">Brooklyn · 430 Graham Ave, Brooklyn, NY 11211</span> — <a href="http://snowgallerynyc.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="twelve-chairs-gallery-101"><strong>Twelve Chairs Gallery</strong><span class="meta">Brooklyn · 101-85 N 3rd St #108, Brooklyn, NY 11249, USA</span> — <a href="https://twelvechairsgallery.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="underdonk-297"><strong>Underdonk</strong><span class="meta">Brooklyn · 297 Grand St, Brooklyn</span> — <a href="https://www.underdonk.com/" target="_blank" rel="noopener">website ↗</a></li>
     </ul>
     <a class="back" href="/">← See all of these on the interactive map</a>
     <section class="about">

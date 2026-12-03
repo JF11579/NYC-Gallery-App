@@ -92,7 +92,8 @@
     section.about p { color:#333; }
     ul.galleries { list-style:none; padding:0; }
     ul.galleries li { background:#fff; border:1px solid #e5e5e5; border-radius:8px;
-                       padding:12px 14px; margin-bottom:8px; }
+                       padding:12px 14px; margin-bottom:8px; scroll-margin-top:16px; }
+    ul.galleries li:target { border:2px solid var(--blue); background:#eef4fd; }
     ul.galleries strong { display:inline; }
     .meta { display:block; color:#666; font-size:.9rem; margin-top:2px; }
     .new { background:#2e7d32; color:#fff; font-size:.72rem; font-weight:700;
@@ -111,10 +112,10 @@
     <p class="intro">Bed-Stuy is a neighborhood of brownstone blocks and deep cultural history, where a small, growing group of galleries focuses heavily on artists of the African diaspora.</p>
     <p class="count">4 galleries · green = new show this week</p>
     <ul class="galleries">
-            <li><span class="new">New show</span> <strong>Welancora Gallery</strong><span class="meta">Brooklyn · 33 Herkimer St, Brooklyn, NY 11216</span> — <a href="http://welancoragallery.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Charlotta Janssen</strong><span class="meta">Brooklyn · 408 Marcus Garvey Blvd, Brooklyn, NY 11216</span></li>
-      <li><strong>LAND Studio &amp; Gallery</strong><span class="meta">Brooklyn · 1101 Bedford Ave, Brooklyn, NY 11216</span> — <a href="http://landgallery.org/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Richard Beavers Gallery, Brooklyn</strong><span class="meta">Brooklyn · 408 Marcus Garvey Blvd, Brooklyn, NY 11216</span> — <a href="http://richardbeaversgallery.com/" target="_blank" rel="noopener">website ↗</a></li>
+            <li id="welancora-gallery-33"><span class="new">New show</span> <strong>Welancora Gallery</strong><span class="meta">Brooklyn · 33 Herkimer St, Brooklyn, NY 11216</span> — <a href="http://welancoragallery.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="charlotta-janssen-408"><strong>Charlotta Janssen</strong><span class="meta">Brooklyn · 408 Marcus Garvey Blvd, Brooklyn, NY 11216</span></li>
+      <li id="land-studio-gallery-1101"><strong>LAND Studio &amp; Gallery</strong><span class="meta">Brooklyn · 1101 Bedford Ave, Brooklyn, NY 11216</span> — <a href="http://landgallery.org/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="richard-beavers-gallery-brooklyn-408"><strong>Richard Beavers Gallery, Brooklyn</strong><span class="meta">Brooklyn · 408 Marcus Garvey Blvd, Brooklyn, NY 11216</span> — <a href="http://richardbeaversgallery.com/" target="_blank" rel="noopener">website ↗</a></li>
     </ul>
     <a class="back" href="/">← See all of these on the interactive map</a>
     <section class="about">

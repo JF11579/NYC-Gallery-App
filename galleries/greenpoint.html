@@ -211,7 +211,8 @@
     section.about p { color:#333; }
     ul.galleries { list-style:none; padding:0; }
     ul.galleries li { background:#fff; border:1px solid #e5e5e5; border-radius:8px;
-                       padding:12px 14px; margin-bottom:8px; }
+                       padding:12px 14px; margin-bottom:8px; scroll-margin-top:16px; }
+    ul.galleries li:target { border:2px solid var(--blue); background:#eef4fd; }
     ul.galleries strong { display:inline; }
     .meta { display:block; color:#666; font-size:.9rem; margin-top:2px; }
     .new { background:#2e7d32; color:#fff; font-size:.72rem; font-weight:700;
@@ -230,22 +231,22 @@
     <p class="intro">Greenpoint's gallery scene is younger and quieter than its neighbors', an emerging art district at the northern tip of Brooklyn.</p>
     <p class="count">16 galleries · green = new show this week</p>
     <ul class="galleries">
-            <li><span class="new">New show</span> <strong>Dreams On Command Gallery</strong><span class="meta">Brooklyn · 42 West St #105, Brooklyn, NY 11222</span> — <a href="https://www.dreamsoncommand.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><span class="new">New show</span> <strong>Harsh Collective</strong><span class="meta">Brooklyn · 61 Greenpoint Ave #103, Brooklyn, NY 11222</span> — <a href="http://www.harshcollective.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><span class="new">New show</span> <strong>Nassau Avenue Gallery</strong><span class="meta">Brooklyn · 123 Nassau Ave, Brooklyn, NY 11222, USA</span> — <a href="http://nassauavenuegallery.square.site/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><span class="new">New show</span> <strong>SUDESTADA</strong><span class="meta">Brooklyn · 67 West St Suite 513, Brooklyn, NY 11222</span> — <a href="https://shop.lasudestada.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><span class="new">New show</span> <strong>The Boiler</strong><span class="meta">Brooklyn · 191 N 14th St, Brooklyn, NY 11249</span> — <a href="http://theboiler191.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>5-50 Gallery</strong><span class="meta">Queens · 5-50 51st Ave, Long Island City, NY 11101</span> — <a href="https://www.5-50gallery.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>BFD Firehouse Studios</strong><span class="meta">Brooklyn · 176 Norman Ave, Brooklyn, NY 11222</span></li>
-      <li><strong>Brooklyn Art Studios</strong><span class="meta">Brooklyn · 276 Greenpoint Ave, Brooklyn, NY 11222, USA</span> — <a href="http://brooklynartstudiosnyc.blogspot.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Danielle Charette Art</strong><span class="meta">Brooklyn · 117 Dobbin St, Brooklyn, NY 11222</span> — <a href="http://www.daniellecharetteart.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Donkey</strong><span class="meta">Brooklyn · 60 West St, Brooklyn, NY 11222</span> — <a href="https://www.donkeybk.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Mirror Gallery</strong><span class="meta">Brooklyn · 937 Manhattan Ave, Brooklyn, NY 11222</span></li>
-      <li><strong>Paul Stamati Gallery</strong><span class="meta">Queens · 51-02 21st St, Long Island City, NY 11101</span> — <a href="http://stamati.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>Simuvac Projects</strong><span class="meta">Brooklyn · 99 Norman Ave, Brooklyn, NY 11222</span> — <a href="http://www.simuvacprojects.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>The High Seas Gallery</strong><span class="meta">Brooklyn · 67 West St Ste 410, Brooklyn, NY 11222</span> — <a href="http://highseasarts.bigcartel.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>THE JAVA PROJECT</strong><span class="meta">Brooklyn · 252 Java St #100, Brooklyn, NY 11222</span> — <a href="http://thejavaproj.com/" target="_blank" rel="noopener">website ↗</a></li>
-      <li><strong>ZDS Creative</strong><span class="meta">Brooklyn · 85 West St, Brooklyn, NY 11222</span> — <a href="https://zdscreative.com/" target="_blank" rel="noopener">website ↗</a></li>
+            <li id="dreams-on-command-gallery-42"><span class="new">New show</span> <strong>Dreams On Command Gallery</strong><span class="meta">Brooklyn · 42 West St #105, Brooklyn, NY 11222</span> — <a href="https://www.dreamsoncommand.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="harsh-collective-61"><span class="new">New show</span> <strong>Harsh Collective</strong><span class="meta">Brooklyn · 61 Greenpoint Ave #103, Brooklyn, NY 11222</span> — <a href="http://www.harshcollective.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="nassau-avenue-gallery-123"><span class="new">New show</span> <strong>Nassau Avenue Gallery</strong><span class="meta">Brooklyn · 123 Nassau Ave, Brooklyn, NY 11222, USA</span> — <a href="http://nassauavenuegallery.square.site/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="sudestada-67"><span class="new">New show</span> <strong>SUDESTADA</strong><span class="meta">Brooklyn · 67 West St Suite 513, Brooklyn, NY 11222</span> — <a href="https://shop.lasudestada.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="the-boiler-191"><span class="new">New show</span> <strong>The Boiler</strong><span class="meta">Brooklyn · 191 N 14th St, Brooklyn, NY 11249</span> — <a href="http://theboiler191.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="5-50-gallery-5"><strong>5-50 Gallery</strong><span class="meta">Queens · 5-50 51st Ave, Long Island City, NY 11101</span> — <a href="https://www.5-50gallery.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="bfd-firehouse-studios-176"><strong>BFD Firehouse Studios</strong><span class="meta">Brooklyn · 176 Norman Ave, Brooklyn, NY 11222</span></li>
+      <li id="brooklyn-art-studios-276"><strong>Brooklyn Art Studios</strong><span class="meta">Brooklyn · 276 Greenpoint Ave, Brooklyn, NY 11222, USA</span> — <a href="http://brooklynartstudiosnyc.blogspot.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="danielle-charette-art-117"><strong>Danielle Charette Art</strong><span class="meta">Brooklyn · 117 Dobbin St, Brooklyn, NY 11222</span> — <a href="http://www.daniellecharetteart.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="donkey-60"><strong>Donkey</strong><span class="meta">Brooklyn · 60 West St, Brooklyn, NY 11222</span> — <a href="https://www.donkeybk.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="mirror-gallery-937"><strong>Mirror Gallery</strong><span class="meta">Brooklyn · 937 Manhattan Ave, Brooklyn, NY 11222</span></li>
+      <li id="paul-stamati-gallery-51"><strong>Paul Stamati Gallery</strong><span class="meta">Queens · 51-02 21st St, Long Island City, NY 11101</span> — <a href="http://stamati.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="simuvac-projects-99"><strong>Simuvac Projects</strong><span class="meta">Brooklyn · 99 Norman Ave, Brooklyn, NY 11222</span> — <a href="http://www.simuvacprojects.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="the-high-seas-gallery-67"><strong>The High Seas Gallery</strong><span class="meta">Brooklyn · 67 West St Ste 410, Brooklyn, NY 11222</span> — <a href="http://highseasarts.bigcartel.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="the-java-project-252"><strong>THE JAVA PROJECT</strong><span class="meta">Brooklyn · 252 Java St #100, Brooklyn, NY 11222</span> — <a href="http://thejavaproj.com/" target="_blank" rel="noopener">website ↗</a></li>
+      <li id="zds-creative-85"><strong>ZDS Creative</strong><span class="meta">Brooklyn · 85 West St, Brooklyn, NY 11222</span> — <a href="https://zdscreative.com/" target="_blank" rel="noopener">website ↗</a></li>
     </ul>
     <a class="back" href="/">← See all of these on the interactive map</a>
     <section class="about">
