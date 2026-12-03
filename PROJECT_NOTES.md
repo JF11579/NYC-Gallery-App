@@ -369,6 +369,10 @@ a bounce. Visitors landing directly on an inner page were never counted at all.
       Eligible; conversion action renamed "Gallery interaction".
 - [ ] Ads decision: bidding optimizes for GA4 `user_engagement` (weak signal); only 3 real
       interactions/month from ads. Options: keep, switch primary to Gallery interaction, or pause.
+- [x] 2026-12-03: campaign goals set to campaign-specific Engagements (Website source only);
+      YouTube follow-on views and YouTube-hosted engagements removed. Location option left
+      at "Presence or interest" on purpose (keeps visitors abroad planning NYC trips).
+      Budget is $1/day.
 - [ ] AdSense rejected `nycgallerytracker.com` 2026-11-06 ("Low value content").
       Hold the re-review until indexing, inbound links and returning visitors improve.
 - [x] 2026-12-02 Search Console (data to 11/26): **29 indexed** (was 3 on 10/23), 22 not.
