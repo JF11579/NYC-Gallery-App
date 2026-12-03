@@ -199,6 +199,26 @@ from other sites.
 
 ## Google Analytics (GA4)
 
+**2026-12-03 — tracking bug found and fixed (bff5c19, 1ea3636).** Every page except
+the homepage had sent nothing to GA4 since the 10/23 tagging: `gtag/js?id=G-2Q4K9KZL0R`
+returns 404 now that the GA4 and Ads tags are one combined Google tag. The homepage
+worked only because it loads gtag.js by `AW-18248246550` and calls `config('AW-…')`
+before `config('G-…')`. All pages now do the same (`GA_HEAD` in site_common.py;
+hand-made pages patched). Verified live: routes/chelsea.html sends page_view to
+G-2Q4K9KZL0R. Side effect: Ads remarketing now sees every page. Inner-page data
+(area pages, holiday page, routes) starts 12/3; everything earlier is homepage only.
+
+**28 days Nov 5 – Dec 2 (homepage only):** 1,301 users, ~20 returning (first_visit
+1,281). Sessions: Direct 875 (11s; 11/10–12 Reddit spike, iPhone app hides the
+referrer), Cross-network ads 419 (6s), Organic Social 125 (23s), Organic Search 33
+(42s, 79% engaged, the best traffic). What visitors do: 29% move the map, 12% click
+pins (5 each), 33% scroll past the map, 4% click out to a gallery site, 18 digest
+sign-ups. New map features barely used (area_filter 3 users, locate_me 2,
+legend_toggle 2). Last 7 days: ~43 users from NJ data-centre towns (Piscataway,
+Clifton, North Bergen, Secaucus) and a run of European visitors — check Ads
+location targeting. Digest email drives ~0 visits: it links gallery sites directly.
+
+
 **Baseline, 28 days Sep 25 – Oct 22, 2026** (before full tracking):
 
 - 471 active users, 469 new — about 2 returning
@@ -318,8 +338,8 @@ a bounce. Visitors landing directly on an inner page were never counted at all.
 
 - [x] 2026-12-02: short r/nycart post is up (open-today map + location button + missing-galleries ask).
 - [ ] **~2026-12-03/04:** read r/nycart replies; add missing galleries, fix wrong hours.
-- [ ] **~2026-12-07:** in GA4, check whether people use the new map features
-      (`locate_me`, `locate_hint_tap`, `area_filter`, `legend_toggle`).
+- [x] 2026-12-03: new map features barely used so far (area_filter 3 users, locate_me 2).
+- [ ] **~2026-12-17:** GA4 Pages report — first real numbers for area pages, holiday page, routes.
 - [ ] **~Dec 18 holiday-hours run:** consider also saving opening times, so the map can
       show "open now" instead of "open today".
 
