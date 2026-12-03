@@ -47,5 +47,8 @@ jobs:
           BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
         run: |
           if [ "$(date -u +%u)" -eq 1 ]; then
+            # The email links this week's archive page, pushed a moment ago;
+            # give Netlify time to deploy it first.
+            sleep 120
             python render_weekly_digest.py
           fi

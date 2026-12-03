@@ -185,6 +185,18 @@ from other sites.
   an inline "check your email" reminder after submit. `check-your-email.html`
   exists too, unused unless Buttondown redirects ever work.
 
+## Weekly digest email (changed 2026-12-03)
+
+The Monday email used to list every changed gallery (200-300) with a link to its
+own website, and sent ~5 visits a month to our site. Now every link points to our
+pages, tagged `utm_source=digest&utm_medium=email&utm_campaign=digest-YYYY-MM-DD`:
+this week's archive page at the top; "New this week": up to 12 galleries with a new
+show title (shop/fair/fundraising/press headings filtered out, one per area in turn);
+then counts per neighborhood, each linking its area page. The workflow waits 120s
+before sending so the archive page is deployed. Preview without sending:
+`python3 render_weekly_digest.py --preview`. Check GA4 (Traffic acquisition,
+source "digest") after the 12/7 send.
+
 ## Gallery outreach
 
 - Log of who has been emailed: check Gmail `in:sent` from hello@ before drafting.
