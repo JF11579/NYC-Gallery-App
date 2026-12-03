@@ -68,12 +68,14 @@ GA_ID = "G-2Q4K9KZL0R"
 # Load gtag.js by the Ads tag ID, as index.html does. Since the GA4 and Ads tags
 # were combined into one Google tag, gtag/js?id=G-... returns 404 and pages
 # loading it sent nothing to Analytics (found 2026-12-03: only "/" had views).
+# The AW- config must come first: GA4 is a destination inside that tag.
 GTAG_LOADER_ID = "AW-18248246550"
 GA_HEAD = f"""  <script async src="https://www.googletagmanager.com/gtag/js?id={GTAG_LOADER_ID}"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){{dataLayer.push(arguments);}}
     gtag('js', new Date());
+    gtag('config', '{GTAG_LOADER_ID}');
     gtag('config', '{GA_ID}');
   </script>
 """
