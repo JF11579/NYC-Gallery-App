@@ -81,12 +81,12 @@
  ],
  "http://allouchegallery.com/": [
   "Join our email list to learn more about upcoming exhibitions.",
-  "Dujour News : Behind the Exhibit: TURN THE LINE",
-  "Complex: “I Never Let The Kid Inside Me Die”: In Conversation With CHITO, Givenchy & Supreme Collaborative Artist",
-  "Forbes: Artist Michael Reeder Explores Identity And Sense Of Self",
+  "Metal Magazine: Machines With Sex Appeal",
   "Elines: The colourful “voice” of the streets",
-  "PURPLE PRESENTS: AN INTERVIEW WITH ARTIST SISSÒN",
-  "The Art Newspaper: Lance De Los Reyes, graffiti artist known as Rambo, has died, aged 44",
+  "Hypebeast: Paul Insect Takes Over Paris’ Allouche Gallery With “There’s More Upstairs” Exhibition",
+  "Forbes: Artist Michael Reeder Explores Identity And Sense Of Self",
+  "Juxtapoz Magazine: The Eyes Are Everywhere: Paul Insect Can “Seeyou”",
+  "Hyperallergic : A Portrait of Black Mental Health in Hues of Black and Blue",
   "New York",
   "Hours"
  ],
@@ -445,6 +445,8 @@
   "Our Next Chapter",
   "CANAL PROJECTS FUND PROUDLY SUPPORTS:",
   "NEW CURATORS",
+  "Do Ho Suh",
+  "Do Ho Suh: I dream in another language",
   "Ha Chong-Hyun",
   "Ha Chong-Hyun: A Retrospective",
   "Canal Projects Fellowship Fund in Korean Art",
@@ -659,7 +661,6 @@
  "http://entrance.nyc/": [
   "Victoire Bourgois Bathing by moonlight",
   "Tom Friedman if I ran the circus",
-  "NADA Miami 2026 Ethan Means Ethan Kramer Victoire Bourgois",
   "JOIN OUR NEWSLETTER"
  ],
  "http://faithartgallerybrooklyn.com/": [
@@ -882,13 +883,11 @@
   "MOCA Cleveland, Ohio, USA",
   "Pulitzer Arts Foundation, Missouri, USA",
   "MoMA PS1, New York, USA",
-  "Fairs",
-  "Art Basel Miami Beach 2026",
   "News",
   "‘John Akomfrah: Listening All Night To The Rain’ at Dundee Contemporary Arts, Scotland",
   "Laure Prouvost permanent commission at JFK Airport Terminal 6, NY, USA",
   "Tony Oursler and Toby Ziegler ‘The Dream of a Ridiculous Man’ at 10 Heddon Street, London",
-  "Julian Opie Presents ‘EVERYONE/EVERYWHERE’ at the Museum of Art & Photography, Bengaluru, India",
+  "Dana Awartani walks through her exhibition at Lisson London",
   "Films",
   "London",
   "New York",
@@ -982,12 +981,12 @@
   "Item added to cart",
   "Home",
   "Current Exhibitions",
-  "Bloom in the Sunlight, Dream in the Moonlight",
-  "Syotatsu & Kansai Noguchi",
-  "Atrás da superfície",
-  "seven lakes",
   "Voice Leading",
+  "Bloom in the Sunlight, Dream in the Moonlight",
+  "Atrás da superfície",
+  "Syotatsu & Kansai Noguchi",
   "成長物 성장물",
+  "seven lakes",
   "Upcoming Exhibitions",
   "Elle s’appelait Clémentine",
   "Watch",
@@ -995,13 +994,14 @@
   "Daniel Jorge – Cantaria",
   "Paula Siebra – Pequeno mapa do tempo, 2026",
   "News",
+  "Département des Pièges",
   "Pol Taburet",
   "Algospeak",
   "Nos diables rouges, nos dérives commotions (...) danse papillon",
   "Western Beef ft. Western Union",
+  "Latin American Histories",
   "The Passenger",
   "Imaginary Engine",
-  "The Mud Room: Itinerant Artists, Folk Spectacles and Painted Walls",
   "Mendes Wood DM",
   "São Paulo, Barra Funda",
   "São Paulo, Casa Iramaia",
@@ -1726,6 +1726,9 @@
  "http://www.alexandergray.com/": [
   "Home",
   "Steve Locke: I said what I said",
+  "Luis Camnitzer: A Perfect Circular Horizon",
+  "Upcoming",
+  "Frieze Los Angeles",
   "Recent",
   "Ronny Quevedo",
   "Chloë Bass",
@@ -2045,8 +2048,8 @@
  ],
  "http://www.chart-gallery.com": [
   "THE MIDDLE MOVES: ABSTRACTION AT FULL TENSION",
-  "NADA MIAMI 2026 : KATE BICKMORE, ANNETTE HUR, SHONA MCANDREW, WHITNEY OLDENBURG, ANNA ORTIZ, MARIAH ROBERTSON, WILL RYMAN AND VINCENT SZAREK",
   "NEWS",
+  "The Middle Moves: Abstraction at Full Tension, CHART, Manhattan",
   "Anna Ortiz Traverses the Multiple Realities of the Borderlands",
   "Whitney Oldenburg in Editors' Selects: May 2026",
   "5 Reviews: Rule-Breaking Processes and Unusual Mediums",
@@ -2425,7 +2428,7 @@
  ],
  "http://www.freightandvolume.com/": [
   "Ward Shelley with Douglas Paulson: Extinction Scenarios",
-  "Oct 24 - Dec 5, 2026"
+  "Oct 24 - Dec 31, 2026"
  ],
  "http://www.friedmanbenda.com/": [
   "Gallery Exhibition",
@@ -2519,7 +2522,7 @@
   "Home",
   "Paris",
   "New York",
-  "Magnus Plessen: Théâtre imaginaire",
+  "Arlene Shechet: Kind of Blue",
   "Cookie preferences"
  ],
  "http://www.galeriezurcher.com/": [
@@ -2540,6 +2543,7 @@
  "http://www.galleryhenoch.com/": [
   "Wishlist",
   "Home",
+  "Holiday Group Show",
   "Cookie preferences"
  ],
  "http://www.gallerymc.org/": [
@@ -2762,8 +2766,8 @@
  "http://www.hollistaggart.com/": [
   "Latest news",
   "Alex Kanevsky Interviewed by Painter Kenichi Hoshine",
+  "Shuling Guo's Temple II at Hollis Taggart Downtown",
   "Closed for Installation",
-  "The 5 Best Booths at Untitled Art, Miami Beach 2026",
   "Latest publications",
   "Teruko Yokoi",
   "Charles Seliger: The Structure of Matter",
@@ -2773,10 +2777,10 @@
   "Holiday Remix II",
   "Hollis Taggart",
   "Gallery Latest",
+  "The 5 Best Booths at Untitled Art, Miami Beach 2026",
   "Teruko Yokoi: Seasons",
   "The price of authority: ADAA and New York’s billion-dollar auction opening",
   "Painting and Poetry: A Reading at Hollis Taggart Downtown",
-  "After a year off, the ADAA's New York fair returns with a new name and revamped layout",
   "In Focus",
   "Late Artist Teruko Yokoi’s Blooming Abstractions Are Capturing New Attention",
   "Tim Kent: Sojourn",
@@ -3110,6 +3114,14 @@
   "Now Trending",
   "BEGIN YOUR ART JOURNEY",
   "Featured Artworks",
+  "Ermine Brocade",
+  "Fantasia",
+  "Joie de Vivre",
+  "Lovers and Idol, 1980",
+  "Motherhood",
+  "Printemps, 1990",
+  "Tuxedo",
+  "Woman and Satyr",
   "We Are The Square Jocular Clan #5, 2018",
   "We Are The Square Jocular Clan #9, 2018",
   "We Are The Square Jocular Clan #7, 2018",
@@ -3123,15 +3135,7 @@
   "United We Stand, 2002",
   "The Dancer, 1982",
   "Peace on Earth II, 2002",
-  "The Art of Giving. The Joy of Collecting.",
-  "Our Galleries",
-  "What our clients are saying",
-  "EXPERTISE",
-  "QUALITY",
-  "TRUST",
-  "INSPIRATION",
-  "Resources",
-  "Newsletter"
+  "The Art of Giving. The Joy of Collecting."
  ],
  "http://www.martosgallery.com": [
   "Item added to cart",
@@ -3481,10 +3485,11 @@
  ],
  "http://www.peninsulaartspace.com/": [
   "Craig Taylor: Heads and Grids",
-  "November 7, 2026 - January 16, 2027 Opening Reception: Saturday, November 7, 6-9 PM Read Press Release Here"
+  "November 7, 2026 - January 16, 2027 Opening Reception: Saturday, November 7, 6-9 PM Read Press Release Here",
+  "Read Margaret McCann’s Article, “Craig Taylor’s public privacy” on Two Coats Of Paint"
  ],
  "http://www.peterblumgallery.com": [
-  "Art Basel Miami Beach",
+  "Current Exhibition",
   "News"
  ],
  "http://www.petzel.com/": [
@@ -3548,11 +3553,10 @@
   "Join our mailing list"
  ],
  "http://www.ppowgallery.com": [
-  "Art Basel Miami Beach",
-  "Adam Putnam",
-  "Deity",
   "Grace Carney",
   "To The Bone",
+  "Adam Putnam",
+  "Deity",
   "Grid-A",
   "Grid-B"
  ],
@@ -3707,7 +3711,7 @@
  ],
  "http://www.robertmann.com/": [
   "ROBERT MANN GALLERY",
-  "OCTOBER 29—DECEMBER 12, 2026 PRESS RELEASE | images",
+  "OCTOBER 29—DECEMBER 23, 2026 PRESS RELEASE | images",
   "on view | JEFF BROUWS: SILENT MONOLITHS",
   "@robertmanngallery",
   "508 West 26th Street Suite 4C New York, NY 10001",
@@ -3810,8 +3814,6 @@
  "http://www.skny.com/": [
   "Kehinde Wiley",
   "What the Light Becomes",
-  "Art Basel Miami Beach 2026",
-  "Booth E23",
   "Brian Rochefort",
   "Backbone of the Night",
   "Grid-B"
@@ -3959,6 +3961,7 @@
   "Michael Kenna",
   "A Private Collection",
   "Art! For the Holidays",
+  "Bill Barrett",
   "Robert Kelly: Below the Surface",
   "Why Collect Collage?",
   "Movement Cast in Bronze: Evolution of Dance in Harlem in the 1990's",
@@ -4108,14 +4111,14 @@
   "Join our mailing list"
  ],
  "http://www.vanderplasgallery.com/": [
-  "Current:",
+  "Upcoming:",
   "Previous:",
+  "Keep on Moving!",
+  "156 Orchard St, New York, NY 10002",
+  "November 19th, 2026 - December 5th, 2026",
   "Around, Above, Below 156 Orchard St, New York, NY 10002 October 2nd, 2026 - October 6th, 2026",
   "縁 — Japanese Craft, Evolved",
   "156 Orchard St, New York, NY 10002 October 2nd, 2026 - October 6th, 2026",
-  "Heavenly Hoodoo Voodoo",
-  "156 Orchard St, New York, NY 10002",
-  "September 10th, 2026 - September 30th, 2026",
   "News:",
   "Van Der Plas Gallery Holiday Art Sale December 12th and 13th, 2026",
   "OPEN CALL: Around, Above, Below",
@@ -4564,6 +4567,7 @@
   "SOFÍA DEL MAR COLLINS",
   "NADA MIAMI 2026",
   "ANNIE BIELSKI",
+  "PAINTWORK",
   "KB JONES"
  ],
  "https://cierrabritton.com/": [
@@ -4682,7 +4686,6 @@
  "https://dlangalleries.com/": [
   "Forthcoming Exhibitions",
   "Featured Insight",
-  "Video",
   "Insights",
   "Register Interest",
   "Enquire"
@@ -4808,7 +4811,6 @@
  "https://entrance.nyc/": [
   "Victoire Bourgois Bathing by moonlight",
   "Tom Friedman if I ran the circus",
-  "NADA Miami 2026 Ethan Means Ethan Kramer Victoire Bourgois",
   "JOIN OUR NEWSLETTER"
  ],
  "https://fd-gallery.com/": [
@@ -4841,6 +4843,7 @@
   "Now available Gagosian Quarterly Winter 2026",
   "Richard Avedon: Hollywood",
   "Friends and Legends: The Collection of Michael Chow",
+  "Hao Liang: Italian Journey",
   "This Is Still Not a Pipe: The Afterlife of Magritte",
   "The Art of Biography Roy Lichtenstein by Avis Berman",
   "Maurizio Cattelan: NIGHT",
@@ -4849,7 +4852,6 @@
   "Julie Curtiss: UNREAL",
   "Connections and Narratives: On Cady Noland’s ‘‘The Clip-On Method’’",
   "Thinking About Brice Marden",
-  "Charlotte Gainsbourg",
   "Stay up-to-date on artists, exhibitions, and events."
  ],
  "https://galeriaazur.art/": [
@@ -5003,8 +5005,8 @@
  "https://hollistaggart.com": [
   "Latest news",
   "Alex Kanevsky Interviewed by Painter Kenichi Hoshine",
+  "Shuling Guo's Temple II at Hollis Taggart Downtown",
   "Closed for Installation",
-  "The 5 Best Booths at Untitled Art, Miami Beach 2026",
   "Latest publications",
   "Teruko Yokoi",
   "Charles Seliger: The Structure of Matter",
@@ -5014,10 +5016,10 @@
   "Holiday Remix II",
   "Hollis Taggart",
   "Gallery Latest",
+  "The 5 Best Booths at Untitled Art, Miami Beach 2026",
   "Teruko Yokoi: Seasons",
   "The price of authority: ADAA and New York’s billion-dollar auction opening",
   "Painting and Poetry: A Reading at Hollis Taggart Downtown",
-  "After a year off, the ADAA's New York fair returns with a new name and revamped layout",
   "In Focus",
   "Late Artist Teruko Yokoi’s Blooming Abstractions Are Capturing New Attention",
   "Tim Kent: Sojourn",
@@ -5152,10 +5154,10 @@
   "OUR STORY"
  ],
  "https://islaa.org/": [
-  "ISLAA at Art Basel Miami Beach 2026",
   "The New York Graphic Workshop: Towards Total Art",
   "Jesús Soto",
   "Manuel Herreros and Mateo Manaure: Mi Nombre es Venezuela",
+  "David Lamelas: The Machine",
   "EXHIBITIONS",
   "RESEARCH",
   "CALENDAR",
@@ -5446,7 +5448,7 @@
   "Payment methods"
  ],
  "https://morrisonhotelgallery.com/": [
-  "Ethan Russell",
+  "Jack Robinson",
   "INFO",
   "GALLERY",
   "FOLLOW US"
@@ -5560,10 +5562,6 @@
   "November 19 – December 19",
   "Nov. 19 – Dec. 19",
   "536 West 22nd Street Main Gallery",
-  "Art Basel Miami Beach",
-  "December 2 – December 6",
-  "Dec. 2 – Dec. 6",
-  "Art Fairs",
   "Nigel Cooke",
   "Leonardo Drew",
   "Yusuke Hanai",
@@ -5815,8 +5813,6 @@
   "Schoelkopf Gallery",
   "25 | 250: A Celebration of American Art : Part II",
   "Spotlight: Clifford Ross",
-  "Art Fair",
-  "Art Basel Miami Beach",
   "In the News",
   "15 Must-See Gallery Shows in New York This Month: Thomas Hart Benton",
   "\"I had to work fast to survive:\" Richard Estes on His Photorealist Paintings of New York City",
@@ -5952,9 +5948,9 @@
   "Connect"
  ],
  "https://tappetovolantegallery.com/": [
-  "NADA Miami 2026",
   "Hidden in Plain Sight",
   "Group Show",
+  "NADA Miami 2026",
   "Cameo",
   "Nora Riggs Solo Show"
  ],
@@ -6009,10 +6005,9 @@
   "TASHI DELEK!",
   "Event Calendar",
   "December",
-  "Sound Meditation",
-  "Vajra Yoga: Yoga Instruction From The Indo-Tibetan Traditions",
   "Vajra Yoga: New Moon Yoga Nidra",
   "Bob’s Buddhism: Pop-Up Series Celebrating the Brilliance of Robert Thurman’s Buddhism | Tantric Bob",
+  "Vajra Yoga: Yoga Instruction From The Indo-Tibetan Traditions",
   "Daily Lunchtime Meditation",
   "Technology, Religion, Future x Columbia: “Dear 2050, Sincerely 2026”",
   "The Three Principal Stages of the Buddhist Path: Lam Rim",
@@ -6206,9 +6201,9 @@
  "https://www.alliedproductions.org/": [
   "ALLIED WINTER FUNDRAISING CAMPAIGN",
   "ALLIED WINTER FUNDRAISING CAMPAIGN 〰️",
-  "Cloudsmith Townhouse Benefit Sale Dec 12 & 19",
+  "Benefit Sale at Cloudsmith Townhouse Dec 12 & 19",
   "NYOBS Queer American Style Sunday, Dec 13th from 6 – 9 pm at FLUX IV",
-  "⭐ Cloudsmith Townhouse Benefit Sale Dec 12 & 19 ⭐ NYOBS Queer American Style Sunday, Dec 13th from 6 – 9 pm at FLUX IV",
+  "⭐ Benefit Sale at Cloudsmith Townhouse Dec 12 & 19 ⭐ NYOBS Queer American Style Sunday, Dec 13th from 6 – 9 pm at FLUX IV",
   "Latest News:",
   "SOLIDARITY WITH PALESTINE",
   "STATEMENT FOR PEACE",
@@ -6356,7 +6351,7 @@
   "Elaine de Kooning",
   "News + Events",
   "Elaine de Kooning Gets Her Time in the Spotlight",
-  "PANEL DISCUSSION | Elaine de Kooning: Our Elaine",
+  "Elaine de Kooning, Escape Artist",
   "Presidents, Bullfighters, and California—Elaine de Kooning Painted Whatever She Wanted",
   "Once and for All",
   "8 Must-See Solo Gallery Shows in November",
@@ -6402,8 +6397,6 @@
   "Xylor Jane Paintings for People , Nov 4 – Dec 19, 2026",
   "Current: 60 Lispenard St, Project Room",
   "Luke Murphy Good Light , Nov 4 – Dec 19, 2026",
-  "Past : Booth C12, Miami Beach Convention Center",
-  "Art Basel Miami Beach, Dec 2 – Dec 6, 2026",
   "Upcoming:",
   "Loading...",
   "Current : Abroms-Engel Institute for the Visual Arts, University of Alabama Birmingham",
@@ -6428,6 +6421,8 @@
  "https://www.culturelablic.org/": [
   "Supporter Soirée",
   "Sunset JAZZ",
+  "Queens Tech Night 2026",
+  "Keynote Speaker: Jason Chen, Editorial Director, Wirecutter - New York Times",
   "NEW WORKS LAB Performing Arts Residency 2027"
  ],
  "https://www.curtissjacobs.gallery/": [
@@ -6730,9 +6725,8 @@
   "Sign up for our Mailing List"
  ],
  "https://www.heathgallerynewyork.com/": [
-  "WE'RE OUTSIDE 2026",
-  "Art. Music. Community. All in the Park.",
-  "Spend the afternoon with us."
+  "Heath Gallery",
+  "About Us"
  ],
  "https://www.helmcontemporary.com/": [
   "antennae",
@@ -6751,17 +6745,16 @@
  "https://www.inglettgallery.com/": [
   "Home",
   "THOMAS LANIGAN-SCHMIDT",
-  "BRENDAN FERNANDES | Never The Same River",
+  "BRENDAN FERNANDES | OTHER MOVES",
   "WILMER WILSON IV | SKIRL!",
-  "CHANNING HANSEN IN CONVERSATION WITH CARLO MCCORMICK",
-  "MARCIA KURE & WILLIAM VILLALONGO | DREAMS OF THIS FUTURE",
+  "MAREN HASSINGER | HARD ART",
+  "WILLIAM VILLALONGO | FULL DISCLOSURE : THE EDGE OF INFORMATION DESIGN",
   "Cookie preferences",
   "Join our mailing list"
  ],
  "https://www.ippodogallery.com/": [
   "Item added to cart",
   "Japanese Fine Art + Craft | Ippodo Gallery",
-  "Leaves of Words: Satoshi Nemoto, Tsuneo Nakazawa, Shinya Yamamura",
   "Strata: Seven Voices in Japanese Clay",
   "Cookie preferences",
   "Join the Ippodo Gallery newsletter"
@@ -6987,7 +6980,7 @@
   "Ky Anderson: Faceted : 179 10th Avenue",
   "Sydney Licht: Duly Noted : 529 West 20th, Suite 6W",
   "Making a Mark : 529 West 20th, Suite 6W",
-  "Picture of the Week : Frances Campani",
+  "Picture of the Week : Dana Piazza",
   "Now Representing Roz Chast",
   "New Work in the Gallery",
   "New Works in the Gallery",
@@ -7248,7 +7241,6 @@
   "Reena Saini Kallat",
   "Brigitte Niedermair",
   "Art Fairs",
-  "Untitled Art",
   "Art Antwerp",
   "SHOP",
   "Tote Bag",
@@ -7347,7 +7339,6 @@
   "Staten Island Children’s Museum: Crazy Science: Liquid Nitrogen",
   "Chinese Scholar’s Garden Tour",
   "PASS: Anodiphony: Voltage into Color and Sound by Sestra Kuya",
-  "Master Composter Certification | Course 2: Introduction to Composting | Virtual Session",
   "Master Composter Certification | Course 3: Soil Health and Soil Science | Virtual",
   "Proximity Exhibition",
   "Experience more at Snug Harbor",
@@ -7373,9 +7364,9 @@
   "Join our mailing list"
  ],
  "https://www.sohoprojectspace.com/": [
-  "November 13 – 29",
-  "ANCESTRAL REFLECTIONS",
-  "THE ART OF FELIX D'EON",
+  "December 10 – January 10",
+  "CHROMATIC INTIMACY",
+  "The Art of Ryan Dziedziech",
   "Past Exhibitions",
   "Drawing Sessions",
   "Join us every Wednesday at 7PM for in-person, life drawing sessions led by Doable Guys.",
