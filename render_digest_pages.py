@@ -532,7 +532,26 @@ def main():
 
     entries = archive_entries(history)
     (OUT_DIR / "index.html").write_text(render_archive_index(entries, total_tracked))
+    write_latest_redirect()
     print(f"  Wrote {OUT_DIR / 'index.html'}  ({len(entries)} weeks in archive)")
+
+
+def write_latest_redirect():
+    """new-shows/latest.html always forwards to the newest weekly page, so a fixed
+    link (the Instagram bio, social posts) never needs editing week to week."""
+    pages = sorted(p.stem for p in OUT_DIR.glob("????-??-??.html"))
+    if not pages:
+        return
+    target = f"/new-shows/{pages[-1]}.html"
+    (OUT_DIR / "latest.html").write_text(
+        "<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\">"
+        "<title>This week's new gallery shows | NYC Gallery Tracker</title>"
+        "<meta name=\"robots\" content=\"noindex\">"
+        f"<link rel=\"canonical\" href=\"https://nycgallerytracker.com{target}\">"
+        f"<meta http-equiv=\"refresh\" content=\"0; url={target}\">"
+        f"<script>location.replace({target!r}+location.search);</script>"
+        f"</head><body><a href=\"{target}\">This week's new shows</a></body></html>\n")
+    print(f"  Wrote {OUT_DIR / 'latest.html'}  (-> {target})")
 
 
 if __name__ == "__main__":
