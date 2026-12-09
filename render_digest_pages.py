@@ -492,9 +492,16 @@ def main():
         # to compare against; publishing that as "nothing changed" states a fact we
         # do not have, on a page that is never rewritten.
         baseline = json.loads(DATA_PATH.read_text()).get("_signals_since")
-        if today_d.weekday() != PUBLISH_WEEKDAY and not force:
-            print(f"  Not publishing: the archive is weekly and today is "
-                  f"{today_d:%A}. Next report publishes Monday. (--force overrides.)")
+        # Weekly: publish on the first run of each week (Monday-anchored), not only
+        # on Mondays. GitHub starts the "noon UTC" schedule 8-13 hours late, so a
+        # Monday run can begin after midnight UTC, and on 11/30 and 12/7 Monday was
+        # skipped entirely: no archive page and no email for two weeks.
+        week_start = (today_d - timedelta(days=(today_d.weekday() - PUBLISH_WEEKDAY) % 7)).isoformat()
+        published = [p.stem for p in OUT_DIR.glob("????-??-??.html")]
+        this_week = [d for d in published if d >= week_start]
+        if this_week and not force:
+            print(f"  Not publishing: this week's report already exists "
+                  f"({this_week[0]}). Next one on the first run from the coming Monday.")
         elif baseline and baseline > cutoff:
             print(f"  REFUSING to publish: the detection baseline was reset on "
                   f"{baseline}, inside this report's window ({cutoff} to {today}).")

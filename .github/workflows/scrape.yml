@@ -28,6 +28,17 @@ jobs:
       - name: Validate data
         run: python validate_data.py
 
+      # Remember whether this week's archive page already existed, so the email
+      # goes out only from the run that creates it (see the last step).
+      - name: Note archive state
+        run: |
+          echo "RUN_DATE=$(date -u +%F)" >> "$GITHUB_ENV"
+          if ls new-shows/????-??-??.html >/dev/null 2>&1; then
+            ls new-shows/????-??-??.html | sort > /tmp/archive_before.txt
+          else
+            : > /tmp/archive_before.txt
+          fi
+
       # Builds every page: gallery cards, guide, walking routes, weekly digest
       # archive, area pages, and sitemap.xml. The sitemap discovers guides/routes/
       # digests from disk, so area pages must run last — build_site.py orders it.
@@ -42,13 +53,20 @@ jobs:
           git commit -m "Update gallery data" || exit 0
           git push
 
-      - name: Send weekly digest email (Mondays only)
+      # Sends once a week: only in the run whose build just created a new weekly
+      # archive page (normally Monday's; Tuesday's if GitHub started Monday's run
+      # after midnight UTC, which skipped the email on 11/30 and 12/7).
+      - name: Send weekly digest email (when a new weekly page was published)
         env:
           BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
         run: |
-          if [ "$(date -u +%u)" -eq 1 ]; then
-            # The email links this week's archive page, pushed a moment ago;
-            # give Netlify time to deploy it first.
+          ls new-shows/????-??-??.html | sort > /tmp/archive_after.txt
+          NEW_PAGE=$(comm -13 /tmp/archive_before.txt /tmp/archive_after.txt | tail -1)
+          if [ -n "$NEW_PAGE" ]; then
+            echo "New weekly page: $NEW_PAGE, sending the digest."
+            # The email links that page, pushed a moment ago; let Netlify deploy it.
             sleep 120
             python render_weekly_digest.py
+          else
+            echo "No new weekly page in this run; no digest."
           fi

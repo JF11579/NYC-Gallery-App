@@ -37,7 +37,8 @@ HIGHLIGHTS = 12
 
 
 def build_digest(features, window_days=7):
-    cutoff = (date.today() - timedelta(days=window_days)).isoformat()
+    # Same 7-day window as the archive page (today and the 6 days before).
+    cutoff = (date.today() - timedelta(days=window_days - 1)).isoformat()
     new_shows = [
         f["properties"] | {"coords": f["geometry"]["coordinates"]} for f in features
         if f["properties"].get("last_updated") and f["properties"]["last_updated"] >= cutoff

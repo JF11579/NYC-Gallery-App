@@ -199,6 +199,14 @@ before sending so the archive page is deployed. Preview without sending:
 `python3 render_weekly_digest.py --preview`. Check GA4 (Traffic acquisition,
 source "digest") after the 12/7 send.
 
+**2026-12-09: weekly email and archive missed 11/30 and 12/7.** GitHub starts the
+noon-UTC schedule 8-13 hours late; both Mondays' runs began after midnight UTC
+(Tuesday), and the old rule only published on a UTC Monday. Now the archive
+publishes on the first run of each Monday-anchored week, and the email sends only
+from the run whose build created a new weekly page (workflow compares the
+new-shows/ listing before and after the build), so a late start can't skip it and a
+second run can't resend it. Email window aligned with the page (7 days incl. today).
+
 ## Gallery outreach
 
 - Log of who has been emailed: check Gmail `in:sent` from hello@ before drafting.
