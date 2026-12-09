@@ -216,7 +216,7 @@ second run can't resend it. Email window aligned with the page (7 days incl. tod
 - **11/24 SENT:** 5 galleries with new shows (Krause, Ki Smith, Equity, AMR Art
   DUMBO, 14BC) + replies to Ritual Division and Field of Play. All 7 went from the
   personal address, not hello@. Ubu Gallery got a second copy of the 11/17 email.
-- **12/9 drafted** (Joe to send from hello@): 10 galleries with new shows in the
+- **12/9 SENT** from hello@ (asked for installation images for the new Instagram @nycgallerytracker): 10 galleries with new shows in the
   12/9 roundup: Van Der Plas, Dashwood Projects, CHART, Chozick Family, apexart,
   Alexander Gray, DC Moore, Lincoln Glenn, Berry Campbell, Gallery Henoch.
 - Gallery 198 (198 24th St): Google lists it as an event venue with no hours, so
