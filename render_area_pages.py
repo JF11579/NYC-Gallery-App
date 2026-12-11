@@ -704,7 +704,7 @@ def build_sitemap(area_slugs):
     digest_dir = Path("new-shows")
     if (digest_dir / "index.html").exists():
         urls.append((f"{BASE_URL}/new-shows/", "weekly", "0.8"))
-    for path in sorted(digest_dir.glob("*.html"), reverse=True):
+    for path in sorted(digest_dir.glob("????-??-??.html"), reverse=True):
         if path.stem != "index":
             urls.append((f"{BASE_URL}/new-shows/{path.name}", "yearly", "0.5"))
 

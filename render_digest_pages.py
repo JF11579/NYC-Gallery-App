@@ -456,7 +456,7 @@ def archive_entries(history):
     entries = {}
     for iso, meta in history.items():
         entries[iso] = meta.get("count", 0)
-    for path in OUT_DIR.glob("*.html"):
+    for path in OUT_DIR.glob("????-??-??.html"):  # dated weeks only, not index or latest
         if path.stem == "index":
             continue
         entries.setdefault(path.stem, 0)
