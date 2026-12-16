@@ -207,6 +207,16 @@ from the run whose build created a new weekly page (workflow compares the
 new-shows/ listing before and after the build), so a late start can't skip it and a
 second run can't resend it. Email window aligned with the page (7 days incl. today).
 
+## Site email (hello@)
+
+- **2026-12-16:** hello@ moved to Google Workspace (Business Starter). Domain verified;
+  MX now Google only, SPF `include:_spf.google.com` (ImprovMX removed). Reason: Gmail ends
+  "Send as" for outside addresses in Jan 2027. Outreach drafts now come from hello@ directly.
+- [ ] **~Dec 18-19:** DKIM (Google needs 24-72 h after Gmail activation), then add the
+      `google._domainkey` TXT in Netlify DNS and start authentication.
+- [ ] Remove old "Send as hello@" from the personal Gmail; cancel ImprovMX.
+- [ ] Put hello@ on the About page.
+
 ## Gallery outreach
 
 - Log of who has been emailed: check Gmail `in:sent` from hello@ before drafting.
@@ -219,6 +229,7 @@ second run can't resend it. Email window aligned with the page (7 days incl. tod
 - **12/9 SENT** from hello@ (asked for installation images for the new Instagram @nycgallerytracker): 10 galleries with new shows in the
   12/9 roundup: Van Der Plas, Dashwood Projects, CHART, Chozick Family, apexart,
   Alexander Gray, DC Moore, Lincoln Glenn, Berry Campbell, Gallery Henoch.
+- **12/16 check:** no replies to the 12/9 batch. Dashwood bounced (bad address); dropped.
 - Gallery 198 (198 24th St): Google lists it as an event venue with no hours, so
   the search misses it. Add by hand if it keeps regular walk-in hours.
 
