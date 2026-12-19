@@ -82,12 +82,12 @@
  ],
  "http://allouchegallery.com/": [
   "Join our email list to learn more about upcoming exhibitions.",
-  "Brooklyn Museum : Swoon: Submerged Motherlands",
-  "Hypebeast: Paul Insect Takes Over Paris’ Allouche Gallery With “There’s More Upstairs” Exhibition",
-  "Surface Magazine: Ben Evans Illustrates Poolside Melodrama",
-  "Hypebeast : Stickymonger Curates “Spray Painterly” Exhibition at Allouche Gallery",
-  "Juxtapose: The “Sorayama Explosion” is Coming to Tokyo",
-  "Paper Magazine: Ben Evans Is Feeling Blessed",
+  "Beautiful Bizarre Magazine: Lori Earley",
+  "Complex: “I Never Let The Kid Inside Me Die”: In Conversation With CHITO, Givenchy & Supreme Collaborative Artist",
+  "The New York Times: New York City Ballet Applies a Surreal Touch to Build Audiences",
+  "Meer: Anaja Hvastija Gaia, Minds and Bodies",
+  "Chito x Givenchy",
+  "Forbes: Ben Evans Opens His Latest Exhibition, “KINK” Today",
   "New York",
   "Hours"
  ],
@@ -664,7 +664,6 @@
  ],
  "http://entrance.nyc/": [
   "Victoire Bourgois Bathing by moonlight",
-  "Tom Friedman if I ran the circus",
   "JOIN OUR NEWSLETTER"
  ],
  "http://faithartgallerybrooklyn.com/": [
@@ -945,6 +944,7 @@
   "Nairy Baghramian",
   "Joanna Piotrowska & Formafantasma",
   "Andrea Fraser",
+  "Carmen de Monteflores",
   "News & Events",
   "Agnieszka Kurant. Singular Plural: Museum Tinguely",
   "Pierre Huyghe: Liminals: Hartwig Museum at De Thomaskerk, Amsterdam",
@@ -986,12 +986,12 @@
   "Item added to cart",
   "Home",
   "Current Exhibitions",
-  "seven lakes",
-  "成長物 성장물",
-  "Voice Leading",
-  "Syotatsu & Kansai Noguchi",
-  "Bloom in the Sunlight, Dream in the Moonlight",
   "Atrás da superfície",
+  "Syotatsu & Kansai Noguchi",
+  "成長物 성장물",
+  "Bloom in the Sunlight, Dream in the Moonlight",
+  "Voice Leading",
+  "seven lakes",
   "Upcoming Exhibitions",
   "Elle s’appelait Clémentine",
   "Watch",
@@ -1048,7 +1048,9 @@
  "http://morganlehmangallery.com/": [
   "Home",
   "Jason Stopa | Open Window",
-  "Fern Apfel and Austin Ballard | Parlor Games",
+  "Fern Apfel & Austin Ballard | Parlor Games",
+  "Amy MacKay & Leah Tacha | Light Sensitive",
+  "Taking Care : Curated by Amy Boone-McCreesh",
   "Cookie preferences",
   "Join our mailing list"
  ],
@@ -1806,15 +1808,13 @@
   "Accessibility"
  ],
  "http://www.amyas.net/": [
-  "Recently Posted",
+  "Main Content",
+  "New Acquisitions",
   "Chamba Iron Torque",
   "All-Raffia Bamileke Ashetu",
   "Yoruba Beaded Cap",
   "Congo Basin Headdress",
-  "In the News",
-  "Amyas Naegele, explorer, dealer, restorer",
   "Mailing List",
-  "About Us",
   "Footer",
   "Contact",
   "Follow Us"
@@ -1974,8 +1974,6 @@
   "Join our mailing list"
  ],
  "http://www.booksteinprojects.com/": [
-  "Stephen Antonakos: Earlier Work",
-  "November 5 - December 18, 2026",
   "A Situation Filled with Danger, Suspicion and Humor: Carmen Cicero at 100",
   "January 14 – February 19, 2027"
  ],
@@ -2093,6 +2091,8 @@
   "Holiday Schedule:",
   "Current Exhibition: Last day Jan. 2, 2026",
   "We're Still Here: Quilted Works Curated by Carolyn Mazloomi",
+  "Upcoming Exhibition:",
+  "Somewhere in the Telling",
   "New Artist Video:",
   "\"If your purpose is to be devotional, you can't be efficient about it\" – Artist Lauren Fensterstock",
   "Art Institute of Chicago Acquires Sharon Kerry-Harlan's Masterpiece:",
@@ -2526,7 +2526,7 @@
   "Home",
   "Paris",
   "New York",
-  "Richard Tuttle Ovals",
+  "Mildred Thompson: Cosmos Calling",
   "Cookie preferences"
  ],
  "http://www.galeriezurcher.com/": [
@@ -2725,6 +2725,7 @@
   "Malin Gabriella Nordin",
   "Kian McKeown",
   "NEWS",
+  "Kian McKeown in the \"critics chronicle\"",
   "sonia louise davis in the \"Brooklyn Rail\"",
   "Brianna Rose Brooks in \"Hyperallergic\"",
   "Carl D’Alvia",
@@ -2830,9 +2831,9 @@
   "Home",
   "Laurie Simmons",
   "News & Highlights",
-  "Ilse Bing at the Metropolitan Museum of Art",
-  "László Moholy-Nagy at MoMA",
-  "Laurie Simmons at MoMA",
+  "\"Photography pulls focus at Art Basel Miami Beach\"",
+  "Now Representing: The Estate of László Moholy-Nagy",
+  "Coming in January: Stephen Shore",
   "Location",
   "Contact",
   "Gallery Hours",
@@ -3455,6 +3456,10 @@
   "Tancredi Di Carcaci: Corpus",
   "Opening Reception: 13 November, 6 – 8pm",
   "14 November 2026 - 16 January 2027",
+  "Upcoming:",
+  "Allegra Toran: The Forest Knows Where You Are",
+  "Opening Reception: 22 january, 6 – 8pm",
+  "22 January - 27 February 2027",
   "Cookie preferences"
  ],
  "http://www.participantinc.org": [
@@ -3614,12 +3619,9 @@
   "Explore iconic design and unexpected finds for the collector on your list.",
   "Building 86",
   "Brooklyn Navy Yard",
-  "Objects: USA",
-  "The Museum of Craft and Design",
-  "Roberto Lugo: Alfarero Del Barrio (Village Potter)",
-  "Experience Roberto Lugo’s monumental new public art exhibition, featuring towering hand-painted sculptures and interactive domino tables that honor Puerto Rican heritage and everyday city life.",
+  "Objects: USA at MCD",
   "Explore: Murrine–Murano–Marquis",
-  "Take a closer look at the fantastically complex works from Murrine–Murano–Marquis in this interactive catalog.",
+  "Take a closer look at the catalog of fantastically complex works from Murrine–Murano–Marquis.",
   "Browse Category",
   "Seating",
   "Lighting",
@@ -3633,7 +3635,6 @@
   "Beds",
   "Doors and screens",
   "About R & Company",
-  "A critical platform for experiencing twentieth and twenty-first-century objects and discovering rare and significant design",
   "Hours"
  ],
  "http://www.rafaelgallery.com/": [
@@ -3947,11 +3948,7 @@
  ],
  "http://www.tanyabonakdargallery.com/": [
   "Home",
-  "Sandra Cinto: The Path to Stars : Tanya Bonakdar Gallery, New York",
-  "Rita Lundqvist : Tanya Bonakdar Gallery, New York",
-  "CURRENT EXHIBITIONS",
-  "Sandra Cinto: The Path to Stars",
-  "Rita Lundqvist",
+  "The gallery is currently closed for the holiday.",
   "UPCOMING EXHIBITIONS",
   "Amalia Pica",
   "Wong Ping: HOLE 19",
@@ -4156,7 +4153,6 @@
  "http://www.vandorenwaxter.com/": [
   "Item added to cart",
   "Home",
-  "Zoe Longfield : A World of One’s Own",
   "About",
   "News",
   "Holiday Hours",
@@ -4361,6 +4357,7 @@
   "We Are Each Other's HARVEST: Black Women and the Politics of Self-Care",
   "Esraa Elfeky",
   "Aio Henry",
+  "Samuel Farrier",
   "Kostas Roussakis",
   "Maria Chale",
   "Hélène Jayet",
@@ -4831,13 +4828,12 @@
  ],
  "https://entrance.nyc/": [
   "Victoire Bourgois Bathing by moonlight",
-  "Tom Friedman if I ran the circus",
   "JOIN OUR NEWSLETTER"
  ],
  "https://fd-gallery.com/": [
-  "Mid Century Marquise and Round Shape Diamond Set Ring",
+  "Ruby and Diamond Ring",
   "Mid Century Ruby and Diamond Ear Clips",
-  "Seed Pearl and Diamond Bracelet"
+  "Sapphire and Diamond Bracelet"
  ],
  "https://flohaus.nyc/": [
   "Tip of the Tongue",
@@ -5313,7 +5309,7 @@
   "the wolftail on the silk, the strength, the tense : Curated by Janice Zhai",
   "Grace Chang and Amos Kang: Scenic Route",
   "Xintong Gao: What Refuses to Settle",
-  "Ziyi Zhang: PIXEL//FLESH",
+  "Me & My Plurals: Yosub Koh and Angela Fang Zirbes",
   "Cookie preferences",
   "Join our mailing list"
  ],
@@ -5531,6 +5527,8 @@
   "Exhibitions",
   "Current Exhibitions",
   "Katherine Bowling | Forecast",
+  "Upcoming Exhibitions",
+  "Brian Sanchez | Rare Form",
   "Past Exhibitions",
   "Eric Uhlir | The Long Light",
   "Let's Escape the Ordinary Curated by Natasha Schlesinger",
@@ -5565,9 +5563,7 @@
   "PHOTOFAIRS | New York 2023",
   "Bending the Line",
   "Online Exhibition: Stephanie Hirsch | Meditation Wheel: Journey to the Center of the Soul",
-  "Intersect Aspen 2023",
-  "Timothy Schmitz and Michael Schultheis",
-  "Margeaux Walter | Don't Be A Square"
+  "Intersect Aspen 2023"
  ],
  "https://nyc.syr.edu/about/lubin-house/palitz-gallery.html": [
   "Palitz Gallery",
@@ -5860,7 +5856,7 @@
   "LAST 3 WORKSHOPS OF THE YEAR!",
   "12.20 - Gal Gelbard | Felted Slippers",
   "12.19 - CASSANDRA MAYELA | Intuitive Weaving: Textile Lamp",
-  "12.17 & 19 - Aheneah | Vintage Fabrics & Biomaterials",
+  "GIFT CARDS",
   "An ongoing curatorial project exploring the many possible futures of a private archive of 632 wool skirts spanning the 1940s through the 1990s. A selection of vintage skirts is available online.",
   "The real surreal world of Sol Pardo, brought to life through art, craft, and collectible design. Discover hand-painted textiles, objects, ceramics, and one-of-a-kind collaborations.",
   "VISIT US",
@@ -6037,7 +6033,6 @@
   "Bid Now on Dinner for 4 with Chef Eric Ripert at Le Bernardin",
   "Event Calendar",
   "December",
-  "Bardo: Afterlife & Reincarnation",
   "Vajra Yoga: Lunar Yoga Nidra for the Winter Solstice",
   "January 2027",
   "Sound Meditation",
@@ -6058,8 +6053,8 @@
   "Book Launch: \"Living Loving-Kindness Workbook: Transforming Fear and Judgment into Compassion and Purpose\"",
   "Cultivating Emotional Balance: 42-Hour Training",
   "NEWS / NOTICES",
+  "Dec 21-Jan 3: No Lunchtime Meditation",
   "Dec. 18, 7:15 PM: Please join the livestream of the 7th World Peace Prayer by Lighting 10,000 Butter Lamps.",
-  "Nov 19: Dr. David Kittay at Glastonbury Abbey: “Faith in Faith – In Heaven and Earth”",
   "Visit & Contact",
   "Programs & Gallery",
   "About & Support",
@@ -6203,8 +6198,6 @@
   "Funding"
  ],
  "https://www.ahugfromtheartworld.com/": [
-  "Stuart Pearson Wright",
-  "Nothing to Worry About",
   "Guy Richards Smit",
   "An Elaborate Coping Mechanism",
   "Hours",
@@ -6637,7 +6630,7 @@
  ],
  "https://www.fieldofplaybk.com/": [
   "FIELD OF PLAY",
-  "Upcoming",
+  "Current",
   "Recent"
  ],
  "https://www.findlaygalleries.com/": [
@@ -7039,6 +7032,7 @@
  "https://www.nagas.art/": [
   "Item added to cart",
   "Home",
+  "Dreams and Spirits",
   "Cookie preferences",
   "Don't miss our latest news!"
  ],
@@ -7049,6 +7043,7 @@
  "https://www.nicodimgallery.com/": [
   "Rebecca Campbell: Oz",
   "New York • December 3 – January 30, 2027",
+  "Nicodim will be closed December 20 – January 4.",
   "Æmen Ededéen / Dean Fox / Daniel Pitín",
   "Los Angeles • November 7 – January 9, 2027",
   "Marta Mattioli: Seven of Cups",
@@ -7152,9 +7147,9 @@
   "Paula Cooper Gallery",
   "Claes Oldenburg",
   "Museum Exhibitions",
+  "Ralph Lemon and Kevin Beasley: Residuum (Tell it anyway)",
   "David Novros: Painting",
   "Luciano Fabro: Inhabiting Space",
-  "Sophie Calle: Something Missing?",
   "News",
   "Exhibition Walkthrough: Rachel Harrison & Alex Kitnick on Claes Oldenburg",
   "Robbie Lee: Live Performance",
@@ -7252,7 +7247,6 @@
  "https://www.richardsaltoun.com/": [
   "Item added to cart",
   "Home",
-  "Brigitte Niedermair : Madame Hirsch",
   "Reena Saini Kallat : Elsewhere is Already Here",
   "Current Exhibitions",
   "Dia al-Azzawi",
@@ -7349,11 +7343,12 @@
   "Where culture meets nature.",
   "What’s on this week",
   "Winter Lantern Festival",
-  "Egger’s Winter Wonderland Igloo Experience",
   "Staten Island Children’s Museum: Zumba Kids",
   "Chinese Scholar’s Garden Tour",
   "Glass House Tour",
+  "Egger’s Winter Wonderland Igloo Experience",
   "Staten Island Children’s Museum: Mighty String Demons",
+  "Staten Island Children’s Museum: Silly Billy",
   "Tiny Gardens Workshop",
   "Cultivating Balance Workshop Series",
   "Master Composter Certification | Course 4: Caring for Soils | Virtual Session",
@@ -7554,7 +7549,7 @@
   "View artworks and register to bid"
  ],
  "https://www.upriseart.com/": [
-  "Keepsake",
+  "Still Lifes",
   "Recently Added",
   "Exhibitions",
   "Collections",
