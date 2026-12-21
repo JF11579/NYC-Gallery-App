@@ -135,5 +135,17 @@
     "count": 288,
     "tracked": 970,
     "with_titles": 105
+  },
+  "2026-12-21": {
+    "boroughs": {
+      "Bronx": 1,
+      "Brooklyn": 40,
+      "Manhattan": 284,
+      "Queens": 6,
+      "Staten Island": 2
+    },
+    "count": 333,
+    "tracked": 970,
+    "with_titles": 108
   }
 }
